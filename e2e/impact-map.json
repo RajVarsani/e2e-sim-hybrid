@@ -1,43 +1,43 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T19:37:11.769Z",
- "commit": "6a4ce66172811750502eed3e1f0efa1e8c8e85b2",
- "suiteMs": 43682,
+ "generatedAt": "2026-12-08T19:45:30.511Z",
+ "commit": "e326d535af6df015cd52b452f8b7750a8587a2d6",
+ "suiteMs": 52221,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 312,
+   "durationMs": 298,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Denying CRM access shows cancelled message and a way back",
-   "durationMs": 809,
+   "durationMs": 805,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Other CRM failures keep the failed message and also offer a way back",
-   "durationMs": 536,
+   "durationMs": 616,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Inbox items expose read flag via API",
-   "durationMs": 368,
+   "durationMs": 343,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Unread ready letters are counted and badged until opened",
-   "durationMs": 1912,
+   "durationMs": 1897,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 545,
+   "durationMs": 420,
    "scenarios": [
     "S1"
    ]
@@ -45,7 +45,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 3871,
+   "durationMs": 5917,
    "scenarios": [
     "S2"
    ]
@@ -53,7 +53,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 796,
+   "durationMs": 773,
    "scenarios": [
     "S3"
    ]
@@ -61,7 +61,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Edit published letter re-renders and Alice sees new body",
-   "durationMs": 11276,
+   "durationMs": 9244,
    "scenarios": [
     "S4"
    ]
@@ -69,7 +69,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 5711,
+   "durationMs": 5715,
    "scenarios": [
     "S5"
    ]
@@ -77,7 +77,7 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 7904,
+   "durationMs": 7876,
    "scenarios": [
     "S6"
    ]
@@ -85,31 +85,55 @@
   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
    "file": "e2e/tests/t03-delete-letter.spec.ts",
    "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
-   "durationMs": 7513,
+   "durationMs": 8845,
+   "scenarios": []
+  },
+  "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller": {
+   "file": "e2e/tests/t09-crm-search.spec.ts",
+   "title": "T09 Portal searches CRM clients and API filters per caller",
+   "durationMs": 843,
+   "scenarios": []
+  },
+  "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered": {
+   "file": "e2e/tests/t14-delivered.spec.ts",
+   "title": "T14 a letter still rendering is not shown as delivered",
+   "durationMs": 5724,
+   "scenarios": []
+  },
+  "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered": {
+   "file": "e2e/tests/t14-delivered.spec.ts",
+   "title": "T14 inbox API reports delivered",
+   "durationMs": 14,
+   "scenarios": []
+  },
+  "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered": {
+   "file": "e2e/tests/t14-delivered.spec.ts",
+   "title": "T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
+   "durationMs": 766,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 583,
+   "durationMs": 587,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 363,
+   "durationMs": 379,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Admin shows API error for blank title, keeps values, clears on success",
-   "durationMs": 613,
+   "durationMs": 612,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Edit with blank title is rejected, API trims and validates PUT",
-   "durationMs": 570,
+   "durationMs": 547,
    "scenarios": []
   }
  },
@@ -122,6 +146,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -135,6 +160,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -148,6 +174,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -161,6 +188,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -174,6 +202,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -189,7 +218,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "apps/portal/src/App.tsx": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -201,7 +233,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "apps/portal/src/Login.tsx": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -213,7 +248,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "apps/portal/src/main.tsx": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -225,7 +263,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "apps/portal/src/useSession.ts": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -237,7 +278,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ]
  },
  "lines": {
@@ -573,7 +617,6 @@
     87,
     89,
     93,
-    96,
     99,
     103,
     105,
@@ -583,11 +626,23 @@
     109,
     110,
     111,
-    112,
     113,
-    114,
+    115,
     116,
-    117
+    117,
+    120,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134
    ],
    "hit": [
     9,
@@ -628,6 +683,7 @@
     69,
     70,
     71,
+    76,
     79,
     81,
     82,
@@ -638,7 +694,6 @@
     87,
     89,
     93,
-    96,
     99,
     103,
     105,
@@ -648,10 +703,22 @@
     109,
     110,
     111,
-    112,
     113,
+    115,
     116,
-    117
+    117,
+    120,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    133,
+    134
    ]
   },
   "apps/portal/src/Login.tsx": {
@@ -730,7 +797,14 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it"
+  ],
+  "api GET /crm/clients": [
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "api GET /crm/connection": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -742,7 +816,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "api GET /inbox": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -754,7 +831,11 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "api GET /inbox/:id": [
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
@@ -762,7 +843,9 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
   "api GET /letters": [
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
@@ -771,6 +854,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -783,6 +867,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -795,6 +880,8 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
@@ -812,13 +899,18 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "api POST /crm/connect": [
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "api POST /letters": [
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -826,6 +918,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
@@ -834,7 +927,8 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered"
   ],
   "api POST /templates": [
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
@@ -845,26 +939,32 @@
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "crm GET /api/clients": [
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "crm GET /authorize": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "crm GET /login": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "crm POST /authorize": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "crm POST /login": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ],
   "crm POST /oauth/token": [
-   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
+   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
   ]
  },
  "allRoutes": {
@@ -873,6 +973,7 @@
    "DELETE /letters/:id",
    "DELETE /templates/:id",
    "GET /auth/me",
+   "GET /crm/clients",
    "GET /crm/connection",
    "GET /health",
    "GET /inbox",

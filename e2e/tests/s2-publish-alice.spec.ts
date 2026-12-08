@@ -27,7 +27,7 @@ test.describe("Letters", () => {
     await expect(row).toContainText(/rendering/i);
 
     // 4. Wait up to ~10s for the render.
-    await expect(row).toContainText(/ready/i, { timeout: 15_000 });
+    await expect(row).toContainText(/delivered/i, { timeout: 15_000 });
 
     // 5. In a second browser context/session open the portal and sign in as alice.
     const alice = await newSession(browser);

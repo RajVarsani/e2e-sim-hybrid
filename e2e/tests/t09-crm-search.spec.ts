@@ -14,7 +14,7 @@ test.describe("CRM client search", () => {
     await expect(page.getByRole("status")).toHaveText("Your CRM is connected");
 
     const clients = page.getByRole("list", { name: "CRM clients" });
-    await expect(clients.getByRole("listitem")).toHaveCount(3);
+    await expect(clients.getByRole("listitem")).toHaveCount(4);
 
     const search = page.getByLabel("Search clients");
     await search.fill("SAM");
@@ -31,14 +31,14 @@ test.describe("CRM client search", () => {
 
     await search.fill("");
     await expect(page.getByText("No clients found.")).toHaveCount(0);
-    await expect(clients.getByRole("listitem")).toHaveCount(3);
+    await expect(clients.getByRole("listitem")).toHaveCount(4);
 
     const token = await page.evaluate(() => localStorage.getItem("token"));
     const authed = { headers: { Authorization: `Bearer ${token}` } };
     const hit = await (await fetch(`${urls.api}/crm/clients?q=PATEL`, authed)).json();
     expect(hit.map((c: { name: string }) => c.name)).toEqual(["Sam Patel"]);
     const all = await (await fetch(`${urls.api}/crm/clients`, authed)).json();
-    expect(all).toHaveLength(3);
+    expect(all).toHaveLength(4);
 
     const bobLogin = await fetch(`${urls.api}/auth/login`, {
       method: "POST",

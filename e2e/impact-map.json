@@ -1,49 +1,55 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T20:08:10.336Z",
- "commit": "3d0251a08a2da881bc09b2d16d3f33a991cf5303",
- "suiteMs": 63369,
+ "generatedAt": "2026-12-08T20:12:58.875Z",
+ "commit": "7bfbf8f61cbaabc558bd7e108f64152c56ad6081",
+ "suiteMs": 70718,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 206,
+   "durationMs": 310,
    "scenarios": []
   },
   "e2e/tests/bulk-publish.spec.ts::Bulk publish > publish selected letters at once": {
    "file": "e2e/tests/bulk-publish.spec.ts",
    "title": "publish selected letters at once",
-   "durationMs": 7596,
+   "durationMs": 7573,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Denying CRM access shows cancelled message and a way back",
-   "durationMs": 606,
+   "durationMs": 783,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Other CRM failures keep the failed message and also offer a way back",
-   "durationMs": 384,
+   "durationMs": 508,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Inbox items expose read flag via API",
-   "durationMs": 251,
+   "durationMs": 348,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Unread ready letters are counted and badged until opened",
-   "durationMs": 1694,
+   "durationMs": 1750,
+   "scenarios": []
+  },
+  "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears": {
+   "file": "e2e/tests/portal-search.spec.ts",
+   "title": "T06 Search filters the inbox by title as you type, shows a no-match message, clears",
+   "durationMs": 503,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 361,
+   "durationMs": 493,
    "scenarios": [
     "S1"
    ]
@@ -51,7 +57,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 5088,
+   "durationMs": 7595,
    "scenarios": [
     "S2"
    ]
@@ -59,7 +65,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 721,
+   "durationMs": 783,
    "scenarios": [
     "S3"
    ]
@@ -67,7 +73,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
-   "durationMs": 10209,
+   "durationMs": 10986,
    "scenarios": [
     "S4"
    ]
@@ -75,7 +81,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 5548,
+   "durationMs": 5776,
    "scenarios": [
     "S5"
    ]
@@ -83,7 +89,7 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 5417,
+   "durationMs": 5748,
    "scenarios": [
     "S6"
    ]
@@ -91,97 +97,97 @@
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 a letter still being prepared shows the preparing message": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 a letter still being prepared shows the preparing message",
-   "durationMs": 355,
+   "durationMs": 501,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 callback with an invalid code shows failed and links back without reload": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 callback with an invalid code shows failed and links back without reload",
-   "durationMs": 378,
+   "durationMs": 508,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 deep links still work and unknown letters link back to the inbox",
-   "durationMs": 443,
+   "durationMs": 616,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 links and back button navigate without a full page load",
-   "durationMs": 628,
+   "durationMs": 718,
    "scenarios": []
   },
   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
    "file": "e2e/tests/t03-delete-letter.spec.ts",
    "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
-   "durationMs": 8619,
+   "durationMs": 7930,
    "scenarios": []
   },
   "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form": {
    "file": "e2e/tests/t04-admin-copy.spec.ts",
    "title": "T04 Letter Studio naming, empty state and compose form",
-   "durationMs": 358,
+   "durationMs": 470,
    "scenarios": []
   },
   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared": {
    "file": "e2e/tests/t07-failed-letter.spec.ts",
    "title": "T07 a failed letter says it could not be delivered, not that it is being prepared",
-   "durationMs": 5669,
+   "durationMs": 6803,
    "scenarios": []
   },
   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller": {
    "file": "e2e/tests/t09-crm-search.spec.ts",
    "title": "T09 Portal searches CRM clients and API filters per caller",
-   "durationMs": 703,
+   "durationMs": 930,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 a letter still rendering is not shown as delivered",
-   "durationMs": 5656,
+   "durationMs": 5788,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 inbox API reports delivered",
-   "durationMs": 11,
+   "durationMs": 22,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
-   "durationMs": 554,
+   "durationMs": 760,
    "scenarios": []
   },
   "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title": {
    "file": "e2e/tests/t19-portal-copy.spec.ts",
    "title": "T19 Friendly portal copy and tab title",
-   "durationMs": 281,
+   "durationMs": 369,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 446,
+   "durationMs": 595,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 263,
+   "durationMs": 382,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Admin shows API error for blank title, keeps values, clears on success",
-   "durationMs": 506,
+   "durationMs": 619,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Edit with blank title is rejected, API trims and validates PUT",
-   "durationMs": 418,
+   "durationMs": 551,
    "scenarios": []
   }
  },
@@ -271,6 +277,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -292,6 +299,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -313,6 +321,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -334,6 +343,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -355,6 +365,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -376,6 +387,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -397,6 +409,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -418,6 +431,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -439,6 +453,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -460,6 +475,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -481,6 +497,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -502,6 +519,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -961,22 +979,30 @@
     8,
     9,
     10,
-    16,
-    17,
-    18,
-    22,
-    27
+    11,
+    12,
+    15,
+    19,
+    20,
+    21,
+    25,
+    26,
+    31
    ],
    "hit": [
     7,
     8,
     9,
     10,
-    16,
-    17,
-    18,
-    22,
-    27
+    11,
+    12,
+    15,
+    19,
+    20,
+    21,
+    25,
+    26,
+    31
    ]
   },
   "apps/portal/src/LetterView.tsx": {
@@ -1171,6 +1197,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -1192,6 +1219,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
@@ -1275,6 +1303,7 @@
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
+   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears",
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",

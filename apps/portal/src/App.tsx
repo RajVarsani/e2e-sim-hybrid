@@ -3,7 +3,7 @@ import { api } from "./api";
 import Login from "./Login";
 import { useSession } from "./useSession";
 
-type Item = { id: number; title: string; status: string; content: string | null };
+type Item = { id: number; title: string; status: string; content: string | null; read: boolean };
 type Crm = { connected: boolean; clients: { id: string; name: string; email: string }[] };
 
 const CRM_URL = import.meta.env.VITE_CRM_URL as string;
@@ -19,7 +19,7 @@ export default function App() {
     <>
       <header>
         <h1><a href="/" style={{ color: "inherit", textDecoration: "none" }}>Portal</a></h1>
-        <span>{user.name} <button className="secondary" onClick={logout}>Sign out</button></span>
+        <span><Notifications /> {user.name} <button className="secondary" onClick={logout}>Sign out</button></span>
       </header>
       {path === "/crm/callback" ? <CrmCallback /> : letterId ? <LetterView id={Number(letterId)} /> : <><Inbox /><CrmPanel /></>}
     </>
@@ -34,6 +34,13 @@ function usePoll<T>(fn: () => Promise<T>, ms: number) {
   return { data, error };
 }
 
+function Notifications() {
+  const fetchInbox = useCallback(() => api<Item[]>("/inbox"), []);
+  const { data } = usePoll(fetchInbox, 1000);
+  const n = data?.filter((l) => l.status === "ready" && !l.read).length ?? 0;
+  return <span>Notifications ({n})</span>;
+}
+
 function Inbox() {
   const fetchInbox = useCallback(() => api<Item[]>("/inbox"), []);
   const { data } = usePoll(fetchInbox, 1000);
@@ -45,7 +52,7 @@ function Inbox() {
         <tbody>
           {data?.map((l) => (
             <tr key={l.id}>
-              <td>{l.status === "ready" ? <a href={`/letters/${l.id}`}>{l.title}</a> : l.title}</td>
+              <td>{l.status === "ready" ? <a href={`/letters/${l.id}`}>{l.title}</a> : l.title}{l.status === "ready" && !l.read && <> <span className="status">New</span></>}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
             </tr>
           ))}

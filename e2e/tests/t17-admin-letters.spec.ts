@@ -8,7 +8,7 @@ async function seedDraft(title: string) {
     body: JSON.stringify({ letters: [{ title, body: "Seed body", recipientEmail: "alice@example.test" }] }),
   });
   expect(r.status).toBe(201);
-  return ((await r.json()) as { letters: { id: number }[] }).letters[0].id;
+  return ((await r.json()) as { letters: { id: number; recipientId: number }[] }).letters[0];
 }
 
 test.describe("Admin letters screen", () => {
@@ -32,11 +32,11 @@ test.describe("Admin letters screen", () => {
   });
 
   test("T17 Recipient column falls back to the id when the user list has no match", async ({ page }) => {
-    const id = await seedDraft("Orphan");
+    const { recipientId } = await seedDraft("Orphan");
     await page.route("**/users", (route) => route.fulfill({ json: [] }));
     await adminLogin(page);
     const row = page.getByRole("row").filter({ hasText: "Orphan" });
-    await expect(row.getByRole("cell", { name: String(id), exact: true })).toBeVisible();
+    await expect(row.getByRole("cell", { name: String(recipientId), exact: true })).toBeVisible();
   });
 
   test.describe("API failures", () => {

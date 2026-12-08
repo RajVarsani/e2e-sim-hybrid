@@ -9,7 +9,7 @@ test.describe("Portal client-side navigation", () => {
     const r = await fetch(`${urls.api}/test/seed`, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ letters: [{ title: "Nav letter", body: "Nav body text.", recipientEmail: "alice@example.test", status: "ready" }] }),
+      body: JSON.stringify({ letters: [{ title: "Nav letter", body: "Nav body text.", recipientEmail: "alice@example.test", status: "delivered" }] }),
     });
     expect(r.status).toBe(201);
   });

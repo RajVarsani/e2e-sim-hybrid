@@ -14,7 +14,7 @@ export default function LetterView({ id }: { id: number }) {
       <Link href="/">Back to inbox</Link>
       <h2>{data.title}</h2>
       <p>Status: <span className={`status status-${data.status}`}>{data.status}</span></p>
-      {data.status === "ready" ? <article aria-label="Letter content">{data.content}</article> : <p>This letter is being prepared...</p>}
+      {data.status === "delivered" ? <article aria-label="Letter content">{data.content}</article> : <p>This letter is being prepared...</p>}
     </main>
   );
 }

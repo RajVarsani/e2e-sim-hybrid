@@ -15,7 +15,7 @@ export default function Inbox() {
         <tbody>
           {data?.map((l) => (
             <tr key={l.id}>
-              <td>{l.status === "ready" ? <Link href={`/letters/${l.id}`}>{l.title}</Link> : l.title}{l.status === "ready" && !l.read && <> <span className="status">New</span></>}</td>
+              <td>{l.status === "delivered" ? <Link href={`/letters/${l.id}`}>{l.title}</Link> : l.title}{l.status === "delivered" && !l.read && <> <span className="status">New</span></>}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
             </tr>
           ))}

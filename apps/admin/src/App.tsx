@@ -51,6 +51,7 @@ function Letters() {
         await api("/letters", { method: "POST", body });
       }
       form.reset();
+      setError("");
       await load();
     } catch (err) { setError((err as Error).message); }
   }

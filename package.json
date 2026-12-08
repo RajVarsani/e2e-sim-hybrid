@@ -16,8 +16,6 @@
     "e2e:report": "bun tools/e2e/report.ts",
     "e2e:integrity": "bun tools/e2e/integrity.ts",
     "e2e:gap": "bun tools/e2e/coverage-gap.ts",
-    "e2e:trace": "bun tools/e2e/traceability.ts",
-    "pipeline:mode": "bun tools/pipeline/set-mode.ts",
     "hooks:install": "git config core.hooksPath tools/hooks"
   },
   "devDependencies": {

@@ -8,10 +8,10 @@ test.describe("CRM client search", () => {
 
   test("T09 Portal searches CRM clients and API filters per caller", async ({ page }) => {
     await portalLogin(page, "alice");
-    await page.getByRole("button", { name: "Connect CRM" }).click();
+    await page.getByRole("button", { name: "Connect your CRM" }).click();
     await signIn(page, "crm.user@example.test", "crm-pass-1");
     await page.getByRole("button", { name: "Allow" }).click();
-    await expect(page.getByRole("status")).toHaveText("CRM connected");
+    await expect(page.getByRole("status")).toHaveText("Your CRM is connected");
 
     const clients = page.getByRole("list", { name: "CRM clients" });
     await expect(clients.getByRole("listitem")).toHaveCount(3);

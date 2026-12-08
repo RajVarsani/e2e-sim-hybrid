@@ -22,12 +22,12 @@ test.describe("Letters", () => {
     await expect(row).toBeVisible();
     await expect(row).toContainText(/draft/i);
 
-    // 3. Click Publish (the publish action).
+    // 3. Click Send (the publish action).
     await row.getByRole("button", { name: "Send" }).click();
     await expect(row).toContainText(/rendering/i);
 
     // 4. Wait up to ~10s for the render.
-    await expect(row).toContainText(/ready/i, { timeout: 15_000 });
+    await expect(row).toContainText(/delivered/i, { timeout: 15_000 });
 
     // 5. In a second browser context/session open the portal and sign in as alice.
     const alice = await newSession(browser);

@@ -19,7 +19,7 @@ test.describe("Letters", () => {
     const row = page.getByRole("row").filter({ hasText: title });
     await expect(row).toBeVisible();
     await row.getByRole("button", { name: "Send" }).click();
-    await expect(row.getByRole("cell", { name: "ready" })).toBeVisible({ timeout: 15_000 });
+    await expect(row.getByRole("cell", { name: "delivered" })).toBeVisible({ timeout: 15_000 });
 
     const alice = await newSession(browser);
     let letterId: string;

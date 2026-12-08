@@ -37,7 +37,7 @@ function usePoll<T>(fn: () => Promise<T>, ms: number) {
 function Notifications() {
   const fetchInbox = useCallback(() => api<Item[]>("/inbox"), []);
   const { data } = usePoll(fetchInbox, 1000);
-  const n = data?.filter((l) => l.status === "ready" && !l.read).length ?? 0;
+  const n = data?.filter((l) => l.status === "delivered" && !l.read).length ?? 0;
   return <span>Notifications ({n})</span>;
 }
 
@@ -52,7 +52,7 @@ function Inbox() {
         <tbody>
           {data?.map((l) => (
             <tr key={l.id}>
-              <td>{l.status === "ready" ? <a href={`/letters/${l.id}`}>{l.title}</a> : l.title}{l.status === "ready" && !l.read && <> <span className="status">New</span></>}</td>
+              <td>{l.status === "delivered" ? <a href={`/letters/${l.id}`}>{l.title}</a> : l.title}{l.status === "delivered" && !l.read && <> <span className="status">New</span></>}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
             </tr>
           ))}
@@ -73,7 +73,7 @@ function LetterView({ id }: { id: number }) {
       <a href="/">Back to inbox</a>
       <h2>{data.title}</h2>
       <p>Status: <span className={`status status-${data.status}`}>{data.status}</span></p>
-      {data.status === "ready" ? <article aria-label="Letter content">{data.content}</article> : <p>This letter is being prepared...</p>}
+      {data.status === "delivered" ? <article aria-label="Letter content">{data.content}</article> : <p>This letter is being prepared...</p>}
     </main>
   );
 }
@@ -93,12 +93,29 @@ function CrmPanel() {
         <>
           <p className="ok" role="status">CRM connected</p>
           <h3>Clients</h3>
-          <ul aria-label="CRM clients">{data.clients.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
+          <ClientSearch />
         </>
       ) : (
         <button onClick={connect}>Connect CRM</button>
       )}
     </main>
+  );
+}
+
+function ClientSearch() {
+  const [q, setQ] = useState("");
+  const [clients, setClients] = useState<Crm["clients"] | null>(null);
+  useEffect(() => {
+    let live = true;
+    api<Crm["clients"]>(`/crm/clients?q=${encodeURIComponent(q)}`).then((r) => { if (live) setClients(r); });
+    return () => { live = false; };
+  }, [q]);
+  return (
+    <>
+      <label>Search clients <input type="search" value={q} onChange={(e) => setQ(e.target.value)} /></label>
+      {clients?.length === 0 && <p>No clients found.</p>}
+      <ul aria-label="CRM clients">{clients?.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
+    </>
   );
 }
 

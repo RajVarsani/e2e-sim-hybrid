@@ -83,8 +83,13 @@ app.get("/letters/:id", auth, adminOnly, (c) => {
   return l ? c.json(adminView(l)) : c.json({ error: "not found" }, 404);
 });
 app.post("/letters", auth, adminOnly, async (c) => {
-  const { title, body, recipientId } = await c.req.json();
-  if (!title || !body || !recipientId) return c.json({ error: "title, body and recipientId are required" }, 400);
+  const b = await c.req.json();
+  const title = String(b.title ?? "").trim();
+  const body = String(b.body ?? "").trim();
+  const recipientId = b.recipientId;
+  if (!title) return c.json({ error: "Title is required" }, 400);
+  if (!body) return c.json({ error: "Body is required" }, 400);
+  if (!recipientId) return c.json({ error: "title, body and recipientId are required" }, 400);
   const r = db.query("INSERT INTO letters (title, body, recipient_id, updated_at) VALUES (?, ?, ?, ?)").run(title, body, recipientId, Date.now());
   return c.json(adminView(fresh(Number(r.lastInsertRowid))!), 201);
 });
@@ -115,8 +120,12 @@ app.put("/letters/:id", auth, adminOnly, async (c) => {
   const l = fresh(id);
   if (!l) return c.json({ error: "not found" }, 404);
   const b = await c.req.json();
+  const title = b.title === undefined ? l.title : String(b.title).trim();
+  const body = b.body === undefined ? l.body : String(b.body).trim();
+  if (!title) return c.json({ error: "Title is required" }, 400);
+  if (!body) return c.json({ error: "Body is required" }, 400);
   db.query("UPDATE letters SET title = ?, body = ?, recipient_id = ?, version = version + 1, updated_at = ? WHERE id = ?")
-    .run(b.title ?? l.title, b.body ?? l.body, b.recipientId ?? l.recipient_id, Date.now(), id);
+    .run(title, body, b.recipientId ?? l.recipient_id, Date.now(), id);
   if (l.published) startRender(id, wantsFail(c));
   return c.json(adminView(fresh(id)!));
 });
@@ -137,7 +146,7 @@ app.delete("/letters/:id", auth, adminOnly, (c) => {
 // portal inbox: only the caller's own published letters
 const inboxItem = (l: Letter) => ({
   id: l.id, title: l.title, status: l.status, updatedAt: l.updated_at, read: !!l.read,
-  content: l.status === "ready" ? l.rendered_body : null,
+  content: l.status === "delivered" ? l.rendered_body : null,
 });
 app.get("/inbox", auth, (c) => {
   const u = c.get("user");
@@ -147,7 +156,7 @@ app.get("/inbox/:id", auth, (c) => {
   const u = c.get("user");
   const l = db.query("SELECT * FROM letters WHERE id = ? AND published = 1 AND recipient_id = ?").get(Number(c.req.param("id")), u.id) as Letter | null;
   if (!l) return c.json({ error: "not found" }, 404);
-  if (l.status === "ready" && !l.read) {
+  if (l.status === "delivered" && !l.read) {
     db.query("UPDATE letters SET read = 1 WHERE id = ?").run(l.id);
     l.read = 1;
   }
@@ -160,6 +169,13 @@ app.get("/crm/connection", auth, (c) => {
   const conn = db.query("SELECT connected_at FROM crm_connections WHERE user_id = ?").get(u.id) as { connected_at: number } | null;
   const clients = db.query("SELECT external_id AS id, name, email FROM crm_clients WHERE user_id = ? ORDER BY id").all(u.id);
   return c.json({ connected: !!conn, connectedAt: conn?.connected_at ?? null, clients });
+});
+app.get("/crm/clients", auth, (c) => {
+  const u = c.get("user");
+  const q = (c.req.query("q") ?? "").toLowerCase();
+  return c.json(db.query(
+    "SELECT external_id AS id, name, email FROM crm_clients WHERE user_id = ? AND (? = '' OR instr(lower(name), ?) > 0 OR instr(lower(email), ?) > 0) ORDER BY id",
+  ).all(u.id, q, q, q));
 });
 app.post("/crm/connect", auth, async (c) => {
   const u = c.get("user");
@@ -200,13 +216,13 @@ if (TEST_MODE) {
   app.post("/test/seed", async (c) => {
     const { letters = [] } = await c.req.json().catch(() => ({}));
     const out: unknown[] = [];
-    for (const l of letters as { title: string; body: string; recipientEmail: string; status?: "draft" | "ready" }[]) {
+    for (const l of letters as { title: string; body: string; recipientEmail: string; status?: "draft" | "delivered" | "ready" }[]) {
       const u = db.query("SELECT id FROM users WHERE email = ?").get(l.recipientEmail) as { id: number } | null;
       if (!u) return c.json({ error: `unknown recipient ${l.recipientEmail}` }, 400);
-      const ready = l.status === "ready";
+      const delivered = l.status === "delivered" || l.status === "ready"; // "ready" is a deprecated alias
       const r = db.query(
         "INSERT INTO letters (title, body, recipient_id, published, status, rendered_body, rendered_version, updated_at) VALUES (?, ?, ?, ?, ?, ?, 1, ?)",
-      ).run(l.title, l.body, u.id, ready ? 1 : 0, ready ? "ready" : "draft", ready ? l.body : null, Date.now());
+      ).run(l.title, l.body, u.id, delivered ? 1 : 0, delivered ? "delivered" : "draft", delivered ? l.body : null, Date.now());
       out.push(adminView(fresh(Number(r.lastInsertRowid))!));
     }
     return c.json({ letters: out }, 201);

@@ -1,43 +1,43 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T19:31:46.626Z",
- "commit": "6c39e78f11bf0378468b4681f06b3ff862e0e0a8",
- "suiteMs": 40229,
+ "generatedAt": "2026-12-08T19:37:11.769Z",
+ "commit": "6a4ce66172811750502eed3e1f0efa1e8c8e85b2",
+ "suiteMs": 43682,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 218,
+   "durationMs": 312,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Denying CRM access shows cancelled message and a way back",
-   "durationMs": 699,
+   "durationMs": 809,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Other CRM failures keep the failed message and also offer a way back",
-   "durationMs": 425,
+   "durationMs": 536,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Inbox items expose read flag via API",
-   "durationMs": 257,
+   "durationMs": 368,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Unread ready letters are counted and badged until opened",
-   "durationMs": 1830,
+   "durationMs": 1912,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 376,
+   "durationMs": 545,
    "scenarios": [
     "S1"
    ]
@@ -45,7 +45,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 7100,
+   "durationMs": 3871,
    "scenarios": [
     "S2"
    ]
@@ -53,7 +53,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 650,
+   "durationMs": 796,
    "scenarios": [
     "S3"
    ]
@@ -61,7 +61,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Edit published letter re-renders and Alice sees new body",
-   "durationMs": 8936,
+   "durationMs": 11276,
    "scenarios": [
     "S4"
    ]
@@ -69,7 +69,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 5135,
+   "durationMs": 5711,
    "scenarios": [
     "S5"
    ]
@@ -77,7 +77,7 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 7357,
+   "durationMs": 7904,
    "scenarios": [
     "S6"
    ]
@@ -85,19 +85,31 @@
   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
    "file": "e2e/tests/t03-delete-letter.spec.ts",
    "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
-   "durationMs": 6537,
+   "durationMs": 7513,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 440,
+   "durationMs": 583,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 269,
+   "durationMs": 363,
+   "scenarios": []
+  },
+  "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success": {
+   "file": "e2e/tests/whitespace-validation.spec.ts",
+   "title": "T16 Admin shows API error for blank title, keeps values, clears on success",
+   "durationMs": 613,
+   "scenarios": []
+  },
+  "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT": {
+   "file": "e2e/tests/whitespace-validation.spec.ts",
+   "title": "T16 Edit with blank title is rejected, API trims and validates PUT",
+   "durationMs": 570,
    "scenarios": []
   }
  },
@@ -111,7 +123,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "apps/admin/src/App.tsx": [
    "e2e/seed.spec.ts::seed",
@@ -122,7 +136,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "apps/admin/src/Login.tsx": [
    "e2e/seed.spec.ts::seed",
@@ -133,7 +149,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "apps/admin/src/main.tsx": [
    "e2e/seed.spec.ts::seed",
@@ -144,7 +162,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "apps/admin/src/useSession.ts": [
    "e2e/seed.spec.ts::seed",
@@ -155,7 +175,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "apps/portal/src/api.ts": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -283,53 +305,54 @@
     53,
     54,
     55,
-    57,
+    56,
     58,
     59,
     60,
     61,
     62,
     63,
-    65,
+    64,
     66,
     67,
-    69,
+    68,
     70,
     71,
-    73,
+    72,
     74,
     75,
     76,
     77,
     78,
-    81,
-    83,
+    79,
+    82,
     84,
     85,
     86,
-    88,
-    92,
+    87,
+    89,
     93,
     94,
-    96,
-    98,
-    101,
+    95,
+    97,
+    99,
     102,
-    104,
+    103,
     105,
     106,
-    114,
+    107,
     115,
-    117,
-    121,
-    123,
+    116,
+    118,
+    122,
     124,
-    127,
+    125,
     128,
     129,
     130,
-    136,
-    141
+    131,
+    137,
+    142
    ],
    "hit": [
     10,
@@ -362,47 +385,50 @@
     51,
     53,
     54,
-    57,
+    55,
+    56,
     58,
     59,
     60,
     61,
     62,
-    65,
+    63,
     66,
     67,
-    69,
+    68,
     70,
-    73,
+    71,
     74,
     75,
     76,
     77,
-    81,
-    83,
+    78,
+    82,
     84,
     85,
     86,
-    88,
-    92,
+    87,
+    89,
     93,
     94,
-    96,
-    98,
+    95,
+    97,
+    99,
     102,
-    104,
+    103,
     105,
-    114,
+    106,
     115,
-    121,
-    123,
+    116,
+    122,
     124,
-    127,
+    125,
     128,
     129,
     130,
-    136,
-    141
+    131,
+    137,
+    142
    ]
   },
   "apps/admin/src/Login.tsx": {
@@ -746,7 +772,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "api GET /templates": [
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
@@ -756,7 +784,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "api GET /users": [
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
@@ -766,7 +796,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "api POST /auth/login": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -781,7 +813,9 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
-   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "api POST /crm/connect": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
@@ -791,7 +825,9 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
-   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "api POST /letters/:id/publish": [
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -805,7 +841,8 @@
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api PUT /letters/:id": [
-   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body"
+   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
+   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
   ],
   "crm GET /api/clients": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"

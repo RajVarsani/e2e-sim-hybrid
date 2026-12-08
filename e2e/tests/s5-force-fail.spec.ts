@@ -18,7 +18,7 @@ test.describe("Letters", () => {
     const row = page.getByRole("row").filter({ hasText: title });
     await expect(row.getByRole("cell", { name: "draft" })).toBeVisible();
 
-    // 2. Click Publish (the publish action).
+    // 2. Click Send (the publish action).
     await row.getByRole("button", { name: "Send" }).click();
     await expect(row.getByRole("cell", { name: "rendering" })).toBeVisible();
 

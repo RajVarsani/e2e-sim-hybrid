@@ -10,20 +10,20 @@ test.describe("Whitespace-only fields", () => {
 
   test("T16 Admin shows API error for blank title, keeps values, clears on success", async ({ page }) => {
     await adminLogin(page);
-    const form = page.getByRole("form", { name: "New letter" });
+    const form = page.getByRole("form", { name: "Compose letter" });
     await createLetter(page, "   ", "Some body", "Alice");
     await expect(form.getByRole("alert")).toHaveText("Title is required");
     await expect(form.getByLabel("Title")).toHaveValue("   ");
     await expect(form.getByLabel("Body")).toHaveValue("Some body");
-    await expect(page.getByText("No letters yet.")).toBeVisible();
+    await expect(page.getByText("Nothing here yet. Compose your first letter above.")).toBeVisible();
 
     await form.getByLabel("Title").fill("  Padded title  ");
     await form.getByLabel("Body").fill("   ");
-    await form.getByRole("button", { name: "Create letter" }).click();
+    await form.getByRole("button", { name: "Save draft" }).click();
     await expect(form.getByRole("alert")).toHaveText("Body is required");
 
     await form.getByLabel("Body").fill("  Real body  ");
-    await form.getByRole("button", { name: "Create letter" }).click();
+    await form.getByRole("button", { name: "Save draft" }).click();
     await expect(form.getByRole("alert")).toHaveCount(0);
     await expect(page.getByRole("row").filter({ hasText: "Padded title" }).getByRole("cell", { name: "Padded title", exact: true })).toBeVisible();
   });

@@ -1,85 +1,85 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T20:33:12.706Z",
- "commit": "5260e1712ca5ee91d036dc1aa6180ac9f3fb64a3",
- "suiteMs": 80080,
+ "generatedAt": "2026-12-08T20:38:44.672Z",
+ "commit": "0c5c959bf9b2baf2a30c0b6d4696fbfad8839064",
+ "suiteMs": 90011,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 329,
+   "durationMs": 302,
    "scenarios": []
   },
   "e2e/tests/bulk-publish.spec.ts::Bulk publish > publish selected letters at once": {
    "file": "e2e/tests/bulk-publish.spec.ts",
    "title": "publish selected letters at once",
-   "durationMs": 7744,
+   "durationMs": 7521,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Denying CRM access shows cancelled message and a way back",
-   "durationMs": 734,
+   "durationMs": 806,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Other CRM failures keep the failed message and also offer a way back",
-   "durationMs": 512,
+   "durationMs": 489,
    "scenarios": []
   },
   "e2e/tests/login-lockout.spec.ts::Login lockout > T20 A successful login before the limit resets the counter": {
    "file": "e2e/tests/login-lockout.spec.ts",
    "title": "T20 A successful login before the limit resets the counter",
-   "durationMs": 26,
+   "durationMs": 27,
    "scenarios": []
   },
   "e2e/tests/login-lockout.spec.ts::Login lockout > T20 Admin sign-in shows the lockout message": {
    "file": "e2e/tests/login-lockout.spec.ts",
    "title": "T20 Admin sign-in shows the lockout message",
-   "durationMs": 399,
+   "durationMs": 403,
    "scenarios": []
   },
   "e2e/tests/login-lockout.spec.ts::Login lockout > T20 API locks an email after 5 failures, even with the right password, and reset clears it": {
    "file": "e2e/tests/login-lockout.spec.ts",
    "title": "T20 API locks an email after 5 failures, even with the right password, and reset clears it",
-   "durationMs": 46,
+   "durationMs": 48,
    "scenarios": []
   },
   "e2e/tests/login-lockout.spec.ts::Login lockout > T20 Failures count per email regardless of case and surrounding spaces": {
    "file": "e2e/tests/login-lockout.spec.ts",
    "title": "T20 Failures count per email regardless of case and surrounding spaces",
-   "durationMs": 20,
+   "durationMs": 22,
    "scenarios": []
   },
   "e2e/tests/login-lockout.spec.ts::Login lockout > T20 Portal sign-in shows the lockout message": {
    "file": "e2e/tests/login-lockout.spec.ts",
    "title": "T20 Portal sign-in shows the lockout message",
-   "durationMs": 332,
+   "durationMs": 349,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Inbox items expose read flag via API",
-   "durationMs": 380,
+   "durationMs": 353,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Unread ready letters are counted and badged until opened",
-   "durationMs": 1778,
+   "durationMs": 1748,
    "scenarios": []
   },
   "e2e/tests/portal-search.spec.ts::Portal inbox search > T06 Search filters the inbox by title as you type, shows a no-match message, clears": {
    "file": "e2e/tests/portal-search.spec.ts",
    "title": "T06 Search filters the inbox by title as you type, shows a no-match message, clears",
-   "durationMs": 450,
+   "durationMs": 447,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 431,
+   "durationMs": 433,
    "scenarios": [
     "S1"
    ]
@@ -87,7 +87,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 5249,
+   "durationMs": 8164,
    "scenarios": [
     "S2"
    ]
@@ -95,7 +95,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 786,
+   "durationMs": 862,
    "scenarios": [
     "S3"
    ]
@@ -103,7 +103,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Published letter is read-only; Duplicate makes an editable draft Alice receives": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Published letter is read-only; Duplicate makes an editable draft Alice receives",
-   "durationMs": 8987,
+   "durationMs": 10929,
    "scenarios": [
     "S4"
    ]
@@ -111,7 +111,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 7720,
+   "durationMs": 6753,
    "scenarios": [
     "S5"
    ]
@@ -119,7 +119,7 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 4763,
+   "durationMs": 7234,
    "scenarios": [
     "S6"
    ]
@@ -127,151 +127,157 @@
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 a letter still being prepared shows the preparing message": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 a letter still being prepared shows the preparing message",
-   "durationMs": 494,
+   "durationMs": 491,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 callback with an invalid code shows failed and links back without reload": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 callback with an invalid code shows failed and links back without reload",
-   "durationMs": 505,
+   "durationMs": 519,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 deep links still work and unknown letters link back to the inbox",
-   "durationMs": 584,
+   "durationMs": 586,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 links and back button navigate without a full page load",
-   "durationMs": 714,
+   "durationMs": 725,
    "scenarios": []
   },
   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
    "file": "e2e/tests/t03-delete-letter.spec.ts",
    "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
-   "durationMs": 9425,
+   "durationMs": 7877,
    "scenarios": []
   },
   "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form": {
    "file": "e2e/tests/t04-admin-copy.spec.ts",
    "title": "T04 Letter Studio naming, empty state and compose form",
-   "durationMs": 456,
+   "durationMs": 471,
    "scenarios": []
   },
   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared": {
    "file": "e2e/tests/t07-failed-letter.spec.ts",
    "title": "T07 a failed letter says it could not be delivered, not that it is being prepared",
-   "durationMs": 6791,
+   "durationMs": 2751,
    "scenarios": []
   },
   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller": {
    "file": "e2e/tests/t09-crm-search.spec.ts",
    "title": "T09 Portal searches CRM clients and API filters per caller",
-   "durationMs": 910,
+   "durationMs": 863,
+   "scenarios": []
+  },
+  "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works": {
+   "file": "e2e/tests/t10-disconnect-crm.spec.ts",
+   "title": "T10 Disconnect clears the connection and reconnecting works",
+   "durationMs": 1266,
    "scenarios": []
   },
   "e2e/tests/t13-editor-role.spec.ts::Admin sign-in roles > T13 admin header shows role and portal users still cannot sign in to admin": {
    "file": "e2e/tests/t13-editor-role.spec.ts",
    "title": "T13 admin header shows role and portal users still cannot sign in to admin",
-   "durationMs": 486,
+   "durationMs": 482,
    "scenarios": []
   },
   "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 API: editor can list and create, publish returns 403, admin publish works": {
    "file": "e2e/tests/t13-editor-role.spec.ts",
    "title": "T13 API: editor can list and create, publish returns 403, admin publish works",
-   "durationMs": 30,
+   "durationMs": 38,
    "scenarios": []
   },
   "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 editor drafts and edits letters but cannot send them": {
    "file": "e2e/tests/t13-editor-role.spec.ts",
    "title": "T13 editor drafts and edits letters but cannot send them",
-   "durationMs": 654,
+   "durationMs": 647,
    "scenarios": []
   },
   "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 editor sees no Resend on a failed letter": {
    "file": "e2e/tests/t13-editor-role.spec.ts",
    "title": "T13 editor sees no Resend on a failed letter",
-   "durationMs": 3649,
+   "durationMs": 6667,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 a letter still rendering is not shown as delivered",
-   "durationMs": 2748,
+   "durationMs": 6763,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 inbox API reports delivered",
-   "durationMs": 15,
+   "durationMs": 18,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
-   "durationMs": 734,
+   "durationMs": 746,
    "scenarios": []
   },
   "e2e/tests/t17-admin-letters.spec.ts::Admin letters screen > API failures > T17 A failed list load is shown in the form": {
    "file": "e2e/tests/t17-admin-letters.spec.ts",
    "title": "T17 A failed list load is shown in the form",
-   "durationMs": 1614,
+   "durationMs": 1633,
    "scenarios": []
   },
   "e2e/tests/t17-admin-letters.spec.ts::Admin letters screen > API failures > T17 A failed send is shown in the form and the letter stays a draft": {
    "file": "e2e/tests/t17-admin-letters.spec.ts",
    "title": "T17 A failed send is shown in the form and the letter stays a draft",
-   "durationMs": 406,
+   "durationMs": 408,
    "scenarios": []
   },
   "e2e/tests/t17-admin-letters.spec.ts::Admin letters screen > T17 Cancel leaves edit mode and sign out unmounts the screen": {
    "file": "e2e/tests/t17-admin-letters.spec.ts",
    "title": "T17 Cancel leaves edit mode and sign out unmounts the screen",
-   "durationMs": 567,
+   "durationMs": 579,
    "scenarios": []
   },
   "e2e/tests/t17-admin-letters.spec.ts::Admin letters screen > T17 Recipient column falls back to the id when the user list has no match": {
    "file": "e2e/tests/t17-admin-letters.spec.ts",
    "title": "T17 Recipient column falls back to the id when the user list has no match",
-   "durationMs": 347,
+   "durationMs": 361,
    "scenarios": []
   },
   "e2e/tests/t18-status-filter.spec.ts::Admin status filter > T18 Status select filters rows, keeps applying while rows update, and shows an empty message": {
    "file": "e2e/tests/t18-status-filter.spec.ts",
    "title": "T18 Status select filters rows, keeps applying while rows update, and shows an empty message",
-   "durationMs": 5822,
+   "durationMs": 6816,
    "scenarios": []
   },
   "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title": {
    "file": "e2e/tests/t19-portal-copy.spec.ts",
    "title": "T19 Friendly portal copy and tab title",
-   "durationMs": 356,
+   "durationMs": 337,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 574,
+   "durationMs": 563,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 351,
+   "durationMs": 359,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Admin shows API error for blank title, keeps values, clears on success",
-   "durationMs": 596,
+   "durationMs": 568,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Edit with blank title is rejected, API trims and validates PUT",
-   "durationMs": 566,
+   "durationMs": 587,
    "scenarios": []
   }
  },
@@ -495,6 +501,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -518,6 +525,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -541,6 +549,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -564,6 +573,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -587,6 +597,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -610,6 +621,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -633,6 +645,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -656,6 +669,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -679,6 +693,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -702,6 +717,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -724,6 +740,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -747,6 +764,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -1204,22 +1222,23 @@
     13,
     14,
     15,
-    17,
-    21,
-    27,
-    31,
+    16,
+    18,
+    22,
+    29,
     33,
-    34,
     35,
     36,
     37,
     38,
     39,
+    40,
     41,
     43,
-    44,
     45,
-    48
+    46,
+    47,
+    50
    ],
    "hit": [
     6,
@@ -1231,22 +1250,23 @@
     13,
     14,
     15,
-    17,
-    21,
-    27,
-    31,
+    16,
+    18,
+    22,
+    29,
     33,
-    34,
     35,
     36,
     37,
     38,
     39,
+    40,
     41,
     43,
-    44,
     45,
-    48
+    46,
+    47,
+    50
    ]
   },
   "apps/portal/src/Inbox.tsx": {
@@ -1446,6 +1466,9 @@
   }
  },
  "routes": {
+  "api DELETE /crm/connection": [
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
+  ],
   "api DELETE /letters/:id": [
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 API: editor can list and create, publish returns 403, admin publish works"
@@ -1465,13 +1488,15 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 editor drafts and edits letters but cannot send them",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it"
   ],
   "api GET /crm/clients": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "api GET /crm/connection": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
@@ -1491,6 +1516,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title"
@@ -1513,6 +1539,7 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -1633,6 +1660,7 @@
    "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form",
    "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works",
    "e2e/tests/t13-editor-role.spec.ts::Admin sign-in roles > T13 admin header shows role and portal users still cannot sign in to admin",
    "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 API: editor can list and create, publish returns 403, admin publish works",
    "e2e/tests/t13-editor-role.spec.ts::Editor role > T13 editor drafts and edits letters but cannot send them",
@@ -1659,7 +1687,8 @@
   "api POST /crm/connect": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 callback with an invalid code shows failed and links back without reload",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "api POST /letters": [
    "e2e/tests/bulk-publish.spec.ts::Bulk publish > publish selected letters at once",
@@ -1704,32 +1733,38 @@
   ],
   "crm GET /api/clients": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "crm GET /authorize": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "crm GET /login": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "crm POST /authorize": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "crm POST /login": [
    "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ],
   "crm POST /oauth/token": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 callback with an invalid code shows failed and links back without reload",
-   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller"
+   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
+   "e2e/tests/t10-disconnect-crm.spec.ts::Disconnect CRM > T10 Disconnect clears the connection and reconnecting works"
   ]
  },
  "allRoutes": {

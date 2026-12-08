@@ -1,19 +1,19 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T17:49:51.019Z",
- "commit": "04f6415d02a279026e3f4a475b9840b34d025b5c",
- "suiteMs": 23914,
+ "generatedAt": "2026-12-08T19:21:24.963Z",
+ "commit": "0ac785620e18388a849c20bb4f8e8550236e3680",
+ "suiteMs": 28403,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 125,
+   "durationMs": 360,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 297,
+   "durationMs": 530,
    "scenarios": [
     "S1"
    ]
@@ -21,7 +21,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 5004,
+   "durationMs": 5908,
    "scenarios": [
     "S2"
    ]
@@ -29,7 +29,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 487,
+   "durationMs": 763,
    "scenarios": [
     "S3"
    ]
@@ -37,7 +37,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Edit published letter re-renders and Alice sees new body",
-   "durationMs": 6807,
+   "durationMs": 10298,
    "scenarios": [
     "S4"
    ]
@@ -45,7 +45,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 5927,
+   "durationMs": 4719,
    "scenarios": [
     "S5"
    ]
@@ -53,10 +53,22 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 5267,
+   "durationMs": 4850,
    "scenarios": [
     "S6"
    ]
+  },
+  "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
+   "file": "e2e/tests/templates.spec.ts",
+   "title": "T01 Save a template, reload, start a letter from it",
+   "durationMs": 616,
+   "scenarios": []
+  },
+  "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
+   "file": "e2e/tests/templates.spec.ts",
+   "title": "T01 Templates API is admin only and delete works; reset clears",
+   "durationMs": 359,
+   "scenarios": []
   }
  },
  "files": {
@@ -66,7 +78,9 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/admin/src/App.tsx": [
    "e2e/seed.spec.ts::seed",
@@ -74,7 +88,9 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/admin/src/Login.tsx": [
    "e2e/seed.spec.ts::seed",
@@ -82,7 +98,9 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/admin/src/main.tsx": [
    "e2e/seed.spec.ts::seed",
@@ -90,7 +108,9 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/admin/src/useSession.ts": [
    "e2e/seed.spec.ts::seed",
@@ -98,7 +118,9 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/portal/src/api.ts": [
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -168,94 +190,136 @@
   },
   "apps/admin/src/App.tsx": {
    "executable": [
-    9,
     10,
     11,
     12,
     13,
-    22,
-    24,
+    14,
+    23,
     25,
     26,
     27,
     28,
+    29,
     30,
     31,
     32,
     34,
     35,
     36,
-    37,
     38,
+    39,
     40,
     41,
     42,
-    43,
     44,
     45,
     46,
+    47,
     48,
     49,
     50,
     52,
     53,
     54,
+    56,
     57,
+    58,
     59,
     60,
+    61,
+    62,
     64,
+    65,
     66,
+    68,
     69,
-    71,
-    72,
+    70,
+    73,
+    75,
+    76,
+    77,
+    78,
     80,
-    81,
-    83,
+    84,
+    85,
     86,
-    87,
-    91,
-    96
+    88,
+    90,
+    93,
+    94,
+    96,
+    97,
+    98,
+    106,
+    107,
+    109,
+    112,
+    113,
+    117,
+    122
    ],
    "hit": [
-    9,
     10,
+    11,
     12,
     13,
-    22,
-    24,
+    14,
+    23,
     25,
     26,
     27,
     28,
+    29,
+    30,
     31,
-    34,
+    32,
     35,
-    36,
-    37,
     38,
+    39,
     40,
     41,
     42,
-    43,
     44,
     45,
     46,
+    47,
     48,
     49,
+    50,
     52,
     53,
+    56,
     57,
+    58,
     59,
     60,
+    61,
     64,
+    65,
     66,
-    71,
+    68,
+    69,
+    73,
+    75,
+    76,
+    77,
+    78,
     80,
-    81,
+    84,
+    85,
     86,
-    87,
-    91,
-    96
+    88,
+    90,
+    94,
+    96,
+    97,
+    106,
+    107,
+    112,
+    113,
+    117,
+    122
    ]
   },
   "apps/admin/src/Login.tsx": {
@@ -527,11 +591,15 @@
   }
  },
  "routes": {
+  "api DELETE /templates/:id": [
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+  ],
   "api GET /auth/me": [
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it"
   ],
   "api GET /crm/connection": [
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -557,14 +625,27 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
+  ],
+  "api GET /templates": [
+   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
+   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
+   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
+   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api GET /users": [
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api POST /auth/login": [
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
@@ -572,7 +653,9 @@
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api POST /crm/connect": [
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
@@ -588,6 +671,10 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+  ],
+  "api POST /templates": [
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
+   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api PUT /letters/:id": [
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body"
@@ -615,6 +702,7 @@
   "api": [
    "DELETE /crm/connection",
    "DELETE /letters/:id",
+   "DELETE /templates/:id",
    "GET /auth/me",
    "GET /crm/connection",
    "GET /health",
@@ -622,12 +710,14 @@
    "GET /inbox/:id",
    "GET /letters",
    "GET /letters/:id",
+   "GET /templates",
    "GET /users",
    "POST /auth/login",
    "POST /auth/logout",
    "POST /crm/connect",
    "POST /letters",
    "POST /letters/:id/publish",
+   "POST /templates",
    "PUT /letters/:id"
   ],
   "crm": [

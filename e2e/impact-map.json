@@ -1,31 +1,43 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T19:29:12.335Z",
- "commit": "33ec6150eaa93b536b279f2188b69ddbe8a13785",
- "suiteMs": 42233,
+ "generatedAt": "2026-12-08T19:31:46.626Z",
+ "commit": "6c39e78f11bf0378468b4681f06b3ff862e0e0a8",
+ "suiteMs": 40229,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 289,
+   "durationMs": 218,
+   "scenarios": []
+  },
+  "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back": {
+   "file": "e2e/tests/crm-denied.spec.ts",
+   "title": "T11 Denying CRM access shows cancelled message and a way back",
+   "durationMs": 699,
+   "scenarios": []
+  },
+  "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back": {
+   "file": "e2e/tests/crm-denied.spec.ts",
+   "title": "T11 Other CRM failures keep the failed message and also offer a way back",
+   "durationMs": 425,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Inbox items expose read flag via API",
-   "durationMs": 341,
+   "durationMs": 257,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Unread ready letters are counted and badged until opened",
-   "durationMs": 1961,
+   "durationMs": 1830,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 435,
+   "durationMs": 376,
    "scenarios": [
     "S1"
    ]
@@ -33,7 +45,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 5835,
+   "durationMs": 7100,
    "scenarios": [
     "S2"
    ]
@@ -41,7 +53,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 768,
+   "durationMs": 650,
    "scenarios": [
     "S3"
    ]
@@ -49,7 +61,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Edit published letter re-renders and Alice sees new body",
-   "durationMs": 10247,
+   "durationMs": 8936,
    "scenarios": [
     "S4"
    ]
@@ -57,7 +69,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 7729,
+   "durationMs": 5135,
    "scenarios": [
     "S5"
    ]
@@ -65,7 +77,7 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 7815,
+   "durationMs": 7357,
    "scenarios": [
     "S6"
    ]
@@ -73,19 +85,19 @@
   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
    "file": "e2e/tests/t03-delete-letter.spec.ts",
    "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
-   "durationMs": 5924,
+   "durationMs": 6537,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 532,
+   "durationMs": 440,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 357,
+   "durationMs": 269,
    "scenarios": []
   }
  },
@@ -146,6 +158,8 @@
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/portal/src/api.ts": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -156,6 +170,8 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/App.tsx": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -166,6 +182,8 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/Login.tsx": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -176,6 +194,8 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/main.tsx": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -186,6 +206,8 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/useSession.ts": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -537,8 +559,9 @@
     111,
     112,
     113,
-    115,
-    116
+    114,
+    116,
+    117
    ],
    "hit": [
     9,
@@ -597,10 +620,12 @@
     107,
     108,
     109,
+    110,
     111,
     112,
-    115,
-    116
+    113,
+    116,
+    117
    ]
   },
   "apps/portal/src/Login.tsx": {
@@ -671,6 +696,8 @@
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api GET /auth/me": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
@@ -680,6 +707,8 @@
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it"
   ],
   "api GET /crm/connection": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -690,6 +719,8 @@
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "api GET /inbox": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
@@ -738,6 +769,8 @@
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api POST /auth/login": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
    "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
@@ -778,15 +811,19 @@
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
   ],
   "crm GET /authorize": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
   ],
   "crm GET /login": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
   ],
   "crm POST /authorize": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
   ],
   "crm POST /login": [
+   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients"
   ],
   "crm POST /oauth/token": [

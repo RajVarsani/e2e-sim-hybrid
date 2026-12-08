@@ -37,6 +37,15 @@ test.describe("Login lockout", () => {
     expect(after.status).toBe(200);
   });
 
+  test("T20 Failures count per email regardless of case and surrounding spaces", async () => {
+    for (const email of ["ALICE@example.test", "Alice@Example.test", " alice@example.test ", "ALICE@EXAMPLE.TEST", "alice@example.test"]) {
+      expect((await login(email, "wrong")).status).toBe(401);
+    }
+    const locked = await login("alice@example.test", "alice-pass-1");
+    expect(locked.status).toBe(429);
+    expect(locked.body).toEqual({ error: LOCKED });
+  });
+
   test("T20 A successful login before the limit resets the counter", async () => {
     for (let i = 0; i < 4; i++) expect((await login("alice@example.test", "wrong")).status).toBe(401);
     expect((await login("alice@example.test", "alice-pass-1")).status).toBe(200);

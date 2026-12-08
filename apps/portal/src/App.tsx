@@ -93,12 +93,29 @@ function CrmPanel() {
         <>
           <p className="ok" role="status">CRM connected</p>
           <h3>Clients</h3>
-          <ul aria-label="CRM clients">{data.clients.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
+          <ClientSearch />
         </>
       ) : (
         <button onClick={connect}>Connect CRM</button>
       )}
     </main>
+  );
+}
+
+function ClientSearch() {
+  const [q, setQ] = useState("");
+  const [clients, setClients] = useState<Crm["clients"] | null>(null);
+  useEffect(() => {
+    let live = true;
+    api<Crm["clients"]>(`/crm/clients?q=${encodeURIComponent(q)}`).then((r) => { if (live) setClients(r); });
+    return () => { live = false; };
+  }, [q]);
+  return (
+    <>
+      <label>Search clients <input type="search" value={q} onChange={(e) => setQ(e.target.value)} /></label>
+      {clients?.length === 0 && <p>No clients found.</p>}
+      <ul aria-label="CRM clients">{clients?.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
+    </>
   );
 }
 

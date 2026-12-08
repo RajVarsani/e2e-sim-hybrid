@@ -20,7 +20,7 @@ test.describe("Letters", () => {
     const row = page.getByRole("row").filter({ hasText: title }).filter({ hasNotText: "Copy of" });
     await expect(row).toBeVisible();
     await expect(row.getByRole("button", { name: "Edit" })).toBeVisible();
-    await row.getByRole("button", { name: "Publish" }).click();
+    await row.getByRole("button", { name: "Send" }).click();
     await expect(row.getByRole("cell", { name: "delivered" })).toBeVisible({ timeout: 15_000 });
 
     // 2. The published letter has no Edit button, and the API refuses to edit it.
@@ -46,7 +46,7 @@ test.describe("Letters", () => {
     await expect(editForm.getByLabel("Body")).toHaveValue(oldBody);
     await editForm.getByLabel("Body").fill(newBody);
     await editForm.getByRole("button", { name: "Save changes" }).click();
-    await copy.getByRole("button", { name: "Publish" }).click();
+    await copy.getByRole("button", { name: "Send" }).click();
     await expect(copy.getByRole("cell", { name: "delivered" })).toBeVisible({ timeout: 15_000 });
 
     // 5. Alice sees the copy with the new body, and the original keeps its old body.

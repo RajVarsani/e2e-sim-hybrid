@@ -8,7 +8,7 @@ test.describe("Letter templates", () => {
 
   test("T01 Save a template, reload, start a letter from it", async ({ page }) => {
     await adminLogin(page);
-    const form = page.getByRole("form", { name: "New letter" });
+    const form = page.getByRole("form", { name: "Compose letter" });
     await form.getByLabel("Title").fill("Welcome pack");
     await form.getByLabel("Body").fill("Hello and welcome.");
     await form.getByRole("button", { name: "Save as template" }).click();

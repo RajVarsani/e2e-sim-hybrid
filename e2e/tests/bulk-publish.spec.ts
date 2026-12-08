@@ -8,10 +8,12 @@ test.describe("Bulk publish", () => {
 
   test("publish selected letters at once", async ({ page }) => {
     await adminLogin(page);
-    await createLetter(page, "Bulk one", "Body one", "Alice");
-    await createLetter(page, "Bulk two", "Body two", "Bob");
-    await createLetter(page, "Bulk three", "Body three", "Alice");
     const row = (t: string) => page.locator("tr").filter({ hasText: t });
+    await createLetter(page, "Bulk one", "Body one", "Alice");
+    await expect(row("Bulk one")).toBeVisible();
+    await createLetter(page, "Bulk two", "Body two", "Bob");
+    await expect(row("Bulk two")).toBeVisible();
+    await createLetter(page, "Bulk three", "Body three", "Alice");
     await expect(row("Bulk three")).toContainText("draft");
 
     const publishSelected = page.getByRole("button", { name: "Publish selected" });

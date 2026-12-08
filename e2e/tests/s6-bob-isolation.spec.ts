@@ -36,7 +36,7 @@ test.describe("Letters", () => {
     const bob = await newSession(browser);
     try {
       await portalLogin(bob.page, "bob");
-      await expect(bob.page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+      await expect(bob.page.getByRole("heading", { name: "My letters" })).toBeVisible();
       await expect(bob.page.getByRole("link", { name: title })).toHaveCount(0);
       await expect(bob.page.getByText(title)).toHaveCount(0);
 

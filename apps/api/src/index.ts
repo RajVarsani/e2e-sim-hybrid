@@ -15,7 +15,7 @@ type User = { id: number; email: string; name: string; role: "admin" | "portal" 
 type Letter = {
   id: number; title: string; body: string; recipient_id: number | null; published: number;
   status: string; version: number; rendered_body: string | null; rendered_version: number | null;
-  force_fail: number; updated_at: number;
+  force_fail: number; updated_at: number; read: number;
 };
 
 const app = new Hono<{ Variables: { user: User } }>();
@@ -136,7 +136,7 @@ app.delete("/letters/:id", auth, adminOnly, (c) => {
 
 // portal inbox: only the caller's own published letters
 const inboxItem = (l: Letter) => ({
-  id: l.id, title: l.title, status: l.status, updatedAt: l.updated_at,
+  id: l.id, title: l.title, status: l.status, updatedAt: l.updated_at, read: !!l.read,
   content: l.status === "ready" ? l.rendered_body : null,
 });
 app.get("/inbox", auth, (c) => {
@@ -146,7 +146,12 @@ app.get("/inbox", auth, (c) => {
 app.get("/inbox/:id", auth, (c) => {
   const u = c.get("user");
   const l = db.query("SELECT * FROM letters WHERE id = ? AND published = 1 AND recipient_id = ?").get(Number(c.req.param("id")), u.id) as Letter | null;
-  return l ? c.json(inboxItem(l)) : c.json({ error: "not found" }, 404);
+  if (!l) return c.json({ error: "not found" }, 404);
+  if (l.status === "ready" && !l.read) {
+    db.query("UPDATE letters SET read = 1 WHERE id = ?").run(l.id);
+    l.read = 1;
+  }
+  return c.json(inboxItem(l));
 });
 
 // CRM connection

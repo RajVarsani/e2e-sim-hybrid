@@ -5,5 +5,5 @@ export function usePoll<T>(fn: () => Promise<T>, ms: number) {
   const [error, setError] = useState<{ status?: number; message: string } | null>(null);
   const run = useCallback(() => fn().then(setData).catch((e) => setError(e)), [fn]);
   useEffect(() => { run(); const t = setInterval(run, ms); return () => clearInterval(t); }, [run, ms]);
-  return { data, error };
+  return { data, error, refresh: run };
 }

@@ -15,7 +15,7 @@ type User = { id: number; email: string; name: string; role: "admin" | "portal" 
 type Letter = {
   id: number; title: string; body: string; recipient_id: number | null; published: number;
   status: string; version: number; rendered_body: string | null; rendered_version: number | null;
-  force_fail: number; updated_at: number;
+  force_fail: number; updated_at: number; read: number;
 };
 
 const app = new Hono<{ Variables: { user: User } }>();
@@ -89,6 +89,19 @@ app.post("/letters", auth, adminOnly, async (c) => {
   return c.json(adminView(fresh(Number(r.lastInsertRowid))!), 201);
 });
 
+// admin: letter templates
+app.get("/templates", auth, adminOnly, (c) => c.json(db.query("SELECT id, name, title, body FROM templates ORDER BY id").all()));
+app.post("/templates", auth, adminOnly, async (c) => {
+  const { name, title, body } = await c.req.json().catch(() => ({}));
+  if (!name || !title || !body) return c.json({ error: "name, title and body are required" }, 400);
+  const r = db.query("INSERT INTO templates (name, title, body) VALUES (?, ?, ?)").run(name, title, body);
+  return c.json({ id: Number(r.lastInsertRowid), name, title, body }, 201);
+});
+app.delete("/templates/:id", auth, adminOnly, (c) => {
+  db.query("DELETE FROM templates WHERE id = ?").run(Number(c.req.param("id")));
+  return c.json({ ok: true });
+});
+
 function startRender(id: number, forceFail: boolean) {
   const delay = 2000 + Math.random() * 4000;
   db.query("UPDATE letters SET status = 'rendering', render_at = ?, force_fail = ?, updated_at = ? WHERE id = ?")
@@ -123,7 +136,7 @@ app.delete("/letters/:id", auth, adminOnly, (c) => {
 
 // portal inbox: only the caller's own published letters
 const inboxItem = (l: Letter) => ({
-  id: l.id, title: l.title, status: l.status, updatedAt: l.updated_at,
+  id: l.id, title: l.title, status: l.status, updatedAt: l.updated_at, read: !!l.read,
   content: l.status === "ready" ? l.rendered_body : null,
 });
 app.get("/inbox", auth, (c) => {
@@ -133,7 +146,12 @@ app.get("/inbox", auth, (c) => {
 app.get("/inbox/:id", auth, (c) => {
   const u = c.get("user");
   const l = db.query("SELECT * FROM letters WHERE id = ? AND published = 1 AND recipient_id = ?").get(Number(c.req.param("id")), u.id) as Letter | null;
-  return l ? c.json(inboxItem(l)) : c.json({ error: "not found" }, 404);
+  if (!l) return c.json({ error: "not found" }, 404);
+  if (l.status === "ready" && !l.read) {
+    db.query("UPDATE letters SET read = 1 WHERE id = ?").run(l.id);
+    l.read = 1;
+  }
+  return c.json(inboxItem(l));
 });
 
 // CRM connection

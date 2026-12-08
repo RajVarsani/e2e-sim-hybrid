@@ -15,8 +15,12 @@ type Props = {
   canPublish: boolean;
 };
 
+const STATUSES = ["draft", "rendering", "delivered", "failed"];
+
 export default function LettersTable({ letters, recipients, selected, bulkNotice, toggle, publishSelected, onEdit, onDuplicate, onPublish, onRemove, canPublish }: Props) {
   const [confirmingId, setConfirmingId] = useState<number | null>(null);
+  const [filter, setFilter] = useState("");
+  const shown = filter ? letters.filter((l) => l.status === filter) : letters;
   async function remove(l: Letter) {
     if (await onRemove(l)) setConfirmingId(null);
   }
@@ -25,10 +29,16 @@ export default function LettersTable({ letters, recipients, selected, bulkNotice
       <h2>Letters</h2>
       {canPublish && <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>}
       {bulkNotice && <p className="ok" role="status">{bulkNotice}</p>}
+      <label>Status
+        <select value={filter} onChange={(e) => setFilter(e.target.value)}>
+          <option value="">All</option>
+          {STATUSES.map((st) => <option key={st} value={st}>{st}</option>)}
+        </select>
+      </label>
       <table>
         <thead><tr><th></th><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
         <tbody>
-          {letters.map((l) => (
+          {shown.map((l) => (
             <tr key={l.id}>
               <td>{canPublish && !l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
               <td>{l.title}</td>
@@ -51,7 +61,7 @@ export default function LettersTable({ letters, recipients, selected, bulkNotice
               </td>
             </tr>
           ))}
-          {letters.length === 0 && <tr><td colSpan={5}>Nothing here yet. Compose your first letter above.</td></tr>}
+          {shown.length === 0 && <tr><td colSpan={5}>{filter ? "No letters with this status." : "Nothing here yet. Compose your first letter above."}</td></tr>}
         </tbody>
       </table>
     </>

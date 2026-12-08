@@ -1,19 +1,31 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T19:21:24.963Z",
- "commit": "0ac785620e18388a849c20bb4f8e8550236e3680",
- "suiteMs": 28403,
+ "generatedAt": "2026-12-08T19:29:12.335Z",
+ "commit": "33ec6150eaa93b536b279f2188b69ddbe8a13785",
+ "suiteMs": 42233,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 360,
+   "durationMs": 289,
+   "scenarios": []
+  },
+  "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
+   "file": "e2e/tests/notifications.spec.ts",
+   "title": "T05 Inbox items expose read flag via API",
+   "durationMs": 341,
+   "scenarios": []
+  },
+  "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
+   "file": "e2e/tests/notifications.spec.ts",
+   "title": "T05 Unread ready letters are counted and badged until opened",
+   "durationMs": 1961,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 530,
+   "durationMs": 435,
    "scenarios": [
     "S1"
    ]
@@ -21,7 +33,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 5908,
+   "durationMs": 5835,
    "scenarios": [
     "S2"
    ]
@@ -29,7 +41,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 763,
+   "durationMs": 768,
    "scenarios": [
     "S3"
    ]
@@ -37,7 +49,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Edit published letter re-renders and Alice sees new body",
-   "durationMs": 10298,
+   "durationMs": 10247,
    "scenarios": [
     "S4"
    ]
@@ -45,7 +57,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 4719,
+   "durationMs": 7729,
    "scenarios": [
     "S5"
    ]
@@ -53,21 +65,27 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 4850,
+   "durationMs": 7815,
    "scenarios": [
     "S6"
    ]
   },
+  "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
+   "file": "e2e/tests/t03-delete-letter.spec.ts",
+   "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
+   "durationMs": 5924,
+   "scenarios": []
+  },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 616,
+   "durationMs": 532,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 359,
+   "durationMs": 357,
    "scenarios": []
   }
  },
@@ -79,6 +97,7 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -89,6 +108,7 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -99,6 +119,7 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -109,6 +130,7 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -119,43 +141,59 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "apps/portal/src/api.ts": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/App.tsx": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/Login.tsx": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/main.tsx": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "apps/portal/src/useSession.ts": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ]
  },
  "lines": {
@@ -204,60 +242,72 @@
     30,
     31,
     32,
-    34,
+    33,
     35,
     36,
-    38,
+    37,
     39,
     40,
     41,
     42,
-    44,
+    43,
     45,
     46,
     47,
     48,
     49,
     50,
-    52,
+    51,
     53,
     54,
-    56,
+    55,
     57,
     58,
     59,
     60,
     61,
     62,
-    64,
+    63,
     65,
     66,
-    68,
+    67,
     69,
     70,
+    71,
     73,
+    74,
     75,
     76,
     77,
     78,
-    80,
+    81,
+    83,
     84,
     85,
     86,
     88,
-    90,
+    92,
     93,
     94,
     96,
-    97,
     98,
+    101,
+    102,
+    104,
+    105,
     106,
-    107,
-    109,
-    112,
-    113,
+    114,
+    115,
     117,
-    122
+    121,
+    123,
+    124,
+    127,
+    128,
+    129,
+    130,
+    136,
+    141
    ],
    "hit": [
     10,
@@ -274,52 +324,63 @@
     30,
     31,
     32,
-    35,
-    38,
+    33,
+    36,
     39,
     40,
     41,
     42,
-    44,
+    43,
     45,
     46,
     47,
     48,
     49,
     50,
-    52,
+    51,
     53,
-    56,
+    54,
     57,
     58,
     59,
     60,
     61,
-    64,
+    62,
     65,
     66,
-    68,
+    67,
     69,
+    70,
     73,
+    74,
     75,
     76,
     77,
-    78,
-    80,
+    81,
+    83,
     84,
     85,
     86,
     88,
-    90,
+    92,
+    93,
     94,
     96,
-    97,
-    106,
-    107,
-    112,
-    113,
-    117,
-    122
+    98,
+    102,
+    104,
+    105,
+    114,
+    115,
+    121,
+    123,
+    124,
+    127,
+    128,
+    129,
+    130,
+    136,
+    141
    ]
   },
   "apps/admin/src/Login.tsx": {
@@ -436,42 +497,48 @@
     38,
     39,
     40,
+    41,
+    42,
+    44,
+    45,
     46,
     47,
-    48,
-    52,
-    57,
+    53,
+    54,
+    55,
     59,
-    60,
-    61,
-    62,
-    63,
     64,
+    66,
+    67,
+    68,
     69,
-    72,
-    74,
-    75,
+    70,
+    71,
     76,
-    77,
-    78,
     79,
-    80,
+    81,
     82,
+    83,
+    84,
+    85,
     86,
+    87,
     89,
-    92,
+    93,
     96,
-    98,
     99,
-    100,
-    101,
-    102,
     103,
-    104,
     105,
     106,
+    107,
     108,
-    109
+    109,
+    110,
+    111,
+    112,
+    113,
+    115,
+    116
    ],
    "hit": [
     9,
@@ -495,39 +562,45 @@
     38,
     39,
     40,
+    41,
+    42,
+    44,
+    45,
     46,
     47,
-    48,
-    52,
-    57,
+    53,
+    54,
+    55,
     59,
-    60,
-    61,
-    62,
-    63,
     64,
-    72,
-    74,
-    75,
-    76,
-    77,
-    78,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
     79,
-    80,
+    81,
     82,
+    83,
+    84,
+    85,
     86,
+    87,
     89,
-    92,
+    93,
     96,
-    98,
     99,
-    100,
-    101,
-    102,
-    104,
+    103,
     105,
+    106,
+    107,
     108,
-    109
+    109,
+    111,
+    112,
+    115,
+    116
    ]
   },
   "apps/portal/src/Login.tsx": {
@@ -591,34 +664,48 @@
   }
  },
  "routes": {
+  "api DELETE /letters/:id": [
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
+  ],
   "api DELETE /templates/:id": [
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api GET /auth/me": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it"
   ],
   "api GET /crm/connection": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "api GET /inbox": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "api GET /inbox/:id": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "api GET /letters": [
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
@@ -626,6 +713,7 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -635,6 +723,7 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -644,16 +733,20 @@
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
   "api POST /auth/login": [
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API",
+   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened",
    "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login",
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears"
   ],
@@ -664,13 +757,15 @@
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "api POST /letters/:id/publish": [
    "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal",
    "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body",
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter"
+   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
+   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere"
   ],
   "api POST /templates": [
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",

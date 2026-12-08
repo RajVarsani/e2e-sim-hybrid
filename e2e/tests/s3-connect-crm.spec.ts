@@ -14,7 +14,7 @@ test.describe("Letters", () => {
     await portalLogin(page, "alice");
 
     // 2. Click Connect CRM.
-    await page.getByRole("button", { name: "Connect CRM" }).click();
+    await page.getByRole("button", { name: "Connect your CRM" }).click();
     await expect(page).toHaveURL(new RegExp(`^${urls.crm}/`));
     await expect(page.getByRole("heading", { name: "CRM sign in" })).toBeVisible();
 
@@ -25,7 +25,7 @@ test.describe("Letters", () => {
     await expect(page).toHaveURL(new RegExp(`^${urls.portal}/`));
 
     // 4. View the CRM clients on the portal.
-    await expect(page.getByRole("status")).toHaveText("CRM connected");
+    await expect(page.getByRole("status")).toHaveText("Your CRM is connected");
     const clients = page.getByRole("list", { name: "CRM clients" });
     await expect(clients.getByRole("listitem")).toHaveCount(3);
     await expect(clients).toContainText("Jordan Lee");

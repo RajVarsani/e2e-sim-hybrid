@@ -38,7 +38,7 @@ export async function adminLogin(page: Page, query = "") {
 export async function portalLogin(page: Page, who: "alice" | "bob") {
   await page.goto(urls.portal);
   await signIn(page, `${who}@example.test`, `${who}-pass-1`);
-  await expect(page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "My letters" })).toBeVisible();
 }
 
 export async function createLetter(page: Page, title: string, body: string, recipient = "Alice") {

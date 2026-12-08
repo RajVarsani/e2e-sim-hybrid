@@ -57,19 +57,19 @@ Test plan for the letters system: admin app (http://admin.localhost:5201), porta
     - expect: CRM shown as connected
     - expect: Clients Jordan Lee, Sam Patel and Riley Chen are listed
 
-#### 1.4. S4 Edit published letter re-renders and Alice sees new body
+#### 1.4. S4 Published letter is read-only; Duplicate makes an editable draft Alice receives
 
 **File:** `tests/letters/s4-edit-published.spec.ts`
 
 **Steps:**
-  1. In admin, sign in, create letter 'Welcome for Alice' for Alice, publish and wait for ready.
-    - expect: Status is ready
-  2. Edit the letter body to 'Updated body text' and save.
-    - expect: Status changes to rendering
-  3. Wait up to ~10s.
-    - expect: Status returns to ready
-  4. In a second session sign in to portal as Alice and open the letter from inbox.
-    - expect: Letter body shows 'Updated body text', not the old body
+  1. In admin, sign in, create letter 'Welcome for Alice' for Alice, publish and wait for delivered.
+    - expect: Status is delivered
+  2. Look at the row actions and try PUT /letters/:id.
+    - expect: No Edit button, Duplicate is shown, API returns 409 'Published letters cannot be edited'
+  3. Click Duplicate, edit the copy's body to 'Updated body text', save and publish.
+    - expect: A draft 'Copy of Welcome for Alice' appears, then becomes delivered
+  4. In a second session sign in to portal as Alice and open both letters.
+    - expect: The copy shows 'Updated body text', the original keeps its old body
 
 #### 1.5. S5 forceFail publish ends failed with Retry; Alice inbox shows failed
 

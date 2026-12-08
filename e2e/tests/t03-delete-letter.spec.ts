@@ -25,10 +25,10 @@ test.describe("Delete letter", () => {
 
       await row.getByRole("button", { name: "Delete", exact: true }).click();
       await expect(row.getByText("Delete this letter?")).toBeVisible();
-      await expect(row.getByRole("button", { name: "Edit" })).toHaveCount(0);
+      await expect(row.getByRole("button", { name: "Duplicate" })).toHaveCount(0);
       await row.getByRole("button", { name: "Keep", exact: true }).click();
       await expect(row.getByText("Delete this letter?")).toHaveCount(0);
-      await expect(row.getByRole("button", { name: "Edit" })).toBeVisible();
+      await expect(row.getByRole("button", { name: "Duplicate" })).toBeVisible();
       await expect(row.getByRole("button", { name: "Delete", exact: true })).toBeVisible();
 
       await row.getByRole("button", { name: "Delete", exact: true }).click();

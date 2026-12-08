@@ -119,6 +119,7 @@ app.put("/letters/:id", auth, adminOnly, async (c) => {
   const id = Number(c.req.param("id"));
   const l = fresh(id);
   if (!l) return c.json({ error: "not found" }, 404);
+  if (l.published) return c.json({ error: "Published letters cannot be edited" }, 409);
   const b = await c.req.json();
   const title = b.title === undefined ? l.title : String(b.title).trim();
   const body = b.body === undefined ? l.body : String(b.body).trim();
@@ -126,7 +127,6 @@ app.put("/letters/:id", auth, adminOnly, async (c) => {
   if (!body) return c.json({ error: "Body is required" }, 400);
   db.query("UPDATE letters SET title = ?, body = ?, recipient_id = ?, version = version + 1, updated_at = ? WHERE id = ?")
     .run(title, body, b.recipientId ?? l.recipient_id, Date.now(), id);
-  if (l.published) startRender(id, wantsFail(c));
   return c.json(adminView(fresh(id)!));
 });
 app.post("/letters/:id/publish", auth, adminOnly, (c) => {

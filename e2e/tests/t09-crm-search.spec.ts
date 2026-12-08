@@ -39,5 +39,17 @@ test.describe("CRM client search", () => {
     expect(hit.map((c: { name: string }) => c.name)).toEqual(["Sam Patel"]);
     const all = await (await fetch(`${urls.api}/crm/clients`, authed)).json();
     expect(all).toHaveLength(3);
+
+    const bobLogin = await fetch(`${urls.api}/auth/login`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email: "bob@example.test", password: "bob-pass-1" }),
+    });
+    const bobToken = (await bobLogin.json()).token;
+    const bobAll = await (await fetch(`${urls.api}/crm/clients`, { headers: { Authorization: `Bearer ${bobToken}` } })).json();
+    expect(bobAll).toEqual([]);
+    const bobHit = await (await fetch(`${urls.api}/crm/clients?q=sam`, { headers: { Authorization: `Bearer ${bobToken}` } })).json();
+    expect(bobHit).toEqual([]);
+    expect((await fetch(`${urls.api}/crm/clients`)).status).toBe(401);
   });
 });

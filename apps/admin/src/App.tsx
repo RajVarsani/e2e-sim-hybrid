@@ -26,6 +26,7 @@ function Letters() {
   const [recipients, setRecipients] = useState<Recipient[]>([]);
   const [editing, setEditing] = useState<Letter | null>(null);
   const [error, setError] = useState("");
+  const [confirmingId, setConfirmingId] = useState<number | null>(null);
 
   const load = useCallback(() => api<Letter[]>("/letters").then(setLetters).catch((e) => setError(e.message)), []);
   useEffect(() => { load(); api<Recipient[]>("/users").then(setRecipients); }, [load]);
@@ -52,6 +53,13 @@ function Letters() {
   async function publish(l: Letter) {
     const q = new URLSearchParams(location.search).get("forceFail") === "1" ? "?forceFail=1" : "";
     try { await api(`/letters/${l.id}/publish${q}`, { method: "POST" }); await load(); } catch (err) { setError((err as Error).message); }
+  }
+  async function remove(l: Letter) {
+    try {
+      await api(`/letters/${l.id}`, { method: "DELETE" });
+      setConfirmingId(null);
+      await load();
+    } catch (err) { setError((err as Error).message); }
   }
 
   return (
@@ -83,8 +91,19 @@ function Letters() {
               <td>{recipients.find((r) => r.id === l.recipientId)?.name ?? l.recipientId}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
               <td>
-                <button className="secondary" onClick={() => setEditing(l)}>Edit</button>{" "}
-                {(!l.published || l.status === "failed") && <button onClick={() => publish(l)}>{l.status === "failed" ? "Retry" : "Publish"}</button>}
+                {confirmingId === l.id ? (
+                  <>
+                    <span>Delete this letter?</span>{" "}
+                    <button onClick={() => remove(l)}>Confirm delete</button>{" "}
+                    <button className="secondary" onClick={() => setConfirmingId(null)}>Keep</button>
+                  </>
+                ) : (
+                  <>
+                    <button className="secondary" onClick={() => setEditing(l)}>Edit</button>{" "}
+                    {(!l.published || l.status === "failed") && <button onClick={() => publish(l)}>{l.status === "failed" ? "Retry" : "Publish"}</button>}{" "}
+                    <button className="secondary" onClick={() => setConfirmingId(l.id)}>Delete</button>
+                  </>
+                )}
               </td>
             </tr>
           ))}

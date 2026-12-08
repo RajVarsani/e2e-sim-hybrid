@@ -12,11 +12,12 @@ type Props = {
   onDuplicate: (l: Letter) => void;
   onPublish: (l: Letter) => void;
   onRemove: (l: Letter) => Promise<boolean>;
+  canPublish: boolean;
 };
 
 const STATUSES = ["draft", "rendering", "delivered", "failed"];
 
-export default function LettersTable({ letters, recipients, selected, bulkNotice, toggle, publishSelected, onEdit, onDuplicate, onPublish, onRemove }: Props) {
+export default function LettersTable({ letters, recipients, selected, bulkNotice, toggle, publishSelected, onEdit, onDuplicate, onPublish, onRemove, canPublish }: Props) {
   const [confirmingId, setConfirmingId] = useState<number | null>(null);
   const [filter, setFilter] = useState("");
   const shown = filter ? letters.filter((l) => l.status === filter) : letters;
@@ -26,7 +27,7 @@ export default function LettersTable({ letters, recipients, selected, bulkNotice
   return (
     <>
       <h2>Letters</h2>
-      <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>
+      {canPublish && <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>}
       {bulkNotice && <p className="ok" role="status">{bulkNotice}</p>}
       <label>Status
         <select value={filter} onChange={(e) => setFilter(e.target.value)}>
@@ -39,7 +40,7 @@ export default function LettersTable({ letters, recipients, selected, bulkNotice
         <tbody>
           {shown.map((l) => (
             <tr key={l.id}>
-              <td>{!l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
+              <td>{canPublish && !l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
               <td>{l.title}</td>
               <td>{recipients.find((r) => r.id === l.recipientId)?.name ?? l.recipientId}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
@@ -53,7 +54,7 @@ export default function LettersTable({ letters, recipients, selected, bulkNotice
                 ) : (
                   <>
                     {l.published ? <button className="secondary" onClick={() => onDuplicate(l)}>Duplicate</button> : <button className="secondary" onClick={() => onEdit(l)}>Edit</button>}{" "}
-                    {(!l.published || l.status === "failed") && <button onClick={() => onPublish(l)}>{l.status === "failed" ? "Resend" : "Send"}</button>}{" "}
+                    {canPublish && (!l.published || l.status === "failed") && <button onClick={() => onPublish(l)}>{l.status === "failed" ? "Resend" : "Send"}</button>}{" "}
                     <button className="secondary" onClick={() => setConfirmingId(l.id)}>Delete</button>
                   </>
                 )}

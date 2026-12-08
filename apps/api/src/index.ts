@@ -11,7 +11,7 @@ const CRM_INTERNAL = internal.crm;
 const CLIENT_ID = process.env.CRM_CLIENT_ID ?? "portal-app";
 const CLIENT_SECRET = process.env.CRM_CLIENT_SECRET ?? "portal-secret";
 
-type User = { id: number; email: string; name: string; role: "admin" | "portal" };
+type User = { id: number; email: string; name: string; role: "admin" | "editor" | "portal" };
 type Letter = {
   id: number; title: string; body: string; recipient_id: number | null; published: number;
   status: string; version: number; rendered_body: string | null; rendered_version: number | null;
@@ -50,8 +50,14 @@ async function auth(c: Context, next: () => Promise<void>) {
   c.set("user", user);
   await next();
 }
+async function staffOnly(c: Context, next: () => Promise<void>) {
+  if (!["admin", "editor"].includes((c.get("user") as User).role)) return c.json({ error: "forbidden" }, 403);
+  await next();
+}
 async function adminOnly(c: Context, next: () => Promise<void>) {
-  if ((c.get("user") as User).role !== "admin") return c.json({ error: "forbidden" }, 403);
+  const role = (c.get("user") as User).role;
+  if (role === "editor") return c.json({ error: "Only admins can publish" }, 403);
+  if (role !== "admin") return c.json({ error: "forbidden" }, 403);
   await next();
 }
 
@@ -84,16 +90,16 @@ app.post("/auth/logout", auth, (c) => {
 });
 
 // admin: users + letters
-app.get("/users", auth, adminOnly, (c) =>
+app.get("/users", auth, staffOnly, (c) =>
   c.json(db.query("SELECT id, email, name FROM users WHERE role = 'portal' ORDER BY id").all()));
 
-app.get("/letters", auth, adminOnly, (c) =>
+app.get("/letters", auth, staffOnly, (c) =>
   c.json((db.query("SELECT * FROM letters ORDER BY id DESC").all() as Letter[]).map(adminView)));
-app.get("/letters/:id", auth, adminOnly, (c) => {
+app.get("/letters/:id", auth, staffOnly, (c) => {
   const l = fresh(Number(c.req.param("id")));
   return l ? c.json(adminView(l)) : c.json({ error: "not found" }, 404);
 });
-app.post("/letters", auth, adminOnly, async (c) => {
+app.post("/letters", auth, staffOnly, async (c) => {
   const b = await c.req.json();
   const title = String(b.title ?? "").trim();
   const body = String(b.body ?? "").trim();
@@ -106,14 +112,14 @@ app.post("/letters", auth, adminOnly, async (c) => {
 });
 
 // admin: letter templates
-app.get("/templates", auth, adminOnly, (c) => c.json(db.query("SELECT id, name, title, body FROM templates ORDER BY id").all()));
-app.post("/templates", auth, adminOnly, async (c) => {
+app.get("/templates", auth, staffOnly, (c) => c.json(db.query("SELECT id, name, title, body FROM templates ORDER BY id").all()));
+app.post("/templates", auth, staffOnly, async (c) => {
   const { name, title, body } = await c.req.json().catch(() => ({}));
   if (!name || !title || !body) return c.json({ error: "name, title and body are required" }, 400);
   const r = db.query("INSERT INTO templates (name, title, body) VALUES (?, ?, ?)").run(name, title, body);
   return c.json({ id: Number(r.lastInsertRowid), name, title, body }, 201);
 });
-app.delete("/templates/:id", auth, adminOnly, (c) => {
+app.delete("/templates/:id", auth, staffOnly, (c) => {
   db.query("DELETE FROM templates WHERE id = ?").run(Number(c.req.param("id")));
   return c.json({ ok: true });
 });
@@ -126,7 +132,7 @@ function startRender(id: number, forceFail: boolean) {
 // forceFail=1 query hook only works when TEST_MODE=1
 const wantsFail = (c: Context) => TEST_MODE && c.req.query("forceFail") === "1";
 
-app.put("/letters/:id", auth, adminOnly, async (c) => {
+app.put("/letters/:id", auth, staffOnly, async (c) => {
   const id = Number(c.req.param("id"));
   const l = fresh(id);
   if (!l) return c.json({ error: "not found" }, 404);
@@ -149,7 +155,7 @@ app.post("/letters/:id/publish", auth, adminOnly, (c) => {
   startRender(id, wantsFail(c));
   return c.json(adminView(fresh(id)!));
 });
-app.delete("/letters/:id", auth, adminOnly, (c) => {
+app.delete("/letters/:id", auth, staffOnly, (c) => {
   db.query("DELETE FROM letters WHERE id = ?").run(Number(c.req.param("id")));
   return c.json({ ok: true });
 });

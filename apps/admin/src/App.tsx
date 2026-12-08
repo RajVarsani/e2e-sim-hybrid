@@ -27,6 +27,8 @@ function Letters() {
   const [recipients, setRecipients] = useState<Recipient[]>([]);
   const [editing, setEditing] = useState<Letter | null>(null);
   const [error, setError] = useState("");
+  const [selected, setSelected] = useState<number[]>([]);
+  const [bulkNotice, setBulkNotice] = useState("");
   const [confirmingId, setConfirmingId] = useState<number | null>(null);
   const [templates, setTemplates] = useState<Template[]>([]);
   const [notice, setNotice] = useState("");
@@ -36,13 +38,14 @@ function Letters() {
   useEffect(() => { load(); api<Recipient[]>("/users").then(setRecipients); api<Template[]>("/templates").then(setTemplates); }, [load]);
   useEffect(() => { const t = setInterval(load, 1000); return () => clearInterval(t); }, [load]);
 
+  const forceQ = () => (new URLSearchParams(location.search).get("forceFail") === "1" ? "?forceFail=1" : "");
   async function save(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
     const f = new FormData(form);
     const body = { title: f.get("title"), body: f.get("body"), recipientId: Number(f.get("recipient")) };
     // test hook: ?forceFail=1 on the admin URL makes renders fail (API needs TEST_MODE=1)
-    const q = new URLSearchParams(location.search).get("forceFail") === "1" ? "?forceFail=1" : "";
+    const q = forceQ();
     try {
       if (editing) {
         await api(`/letters/${editing.id}${q}`, { method: "PUT", body });
@@ -68,7 +71,7 @@ function Letters() {
     setDraft(t ? { title: t.title, body: t.body } : null);
   }
   async function publish(l: Letter) {
-    const q = new URLSearchParams(location.search).get("forceFail") === "1" ? "?forceFail=1" : "";
+    const q = forceQ();
     try { await api(`/letters/${l.id}/publish${q}`, { method: "POST" }); await load(); } catch (err) { setError((err as Error).message); }
   }
   async function remove(l: Letter) {
@@ -78,6 +81,18 @@ function Letters() {
       await load();
     } catch (err) { setError((err as Error).message); }
   }
+
+  async function publishSelected() {
+    const q = forceQ();
+    const ids = selected;
+    try {
+      for (const id of ids) await api(`/letters/${id}/publish${q}`, { method: "POST" });
+      setSelected([]);
+      setBulkNotice(`Published ${ids.length} letters`);
+      await load();
+    } catch (err) { setError((err as Error).message); }
+  }
+  const toggle = (id: number) => setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
 
   return (
     <main>
@@ -109,11 +124,14 @@ function Letters() {
       </form>
 
       <h2>Letters</h2>
+      <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>
+      {bulkNotice && <p className="ok" role="status">{bulkNotice}</p>}
       <table>
-        <thead><tr><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
+        <thead><tr><th></th><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
         <tbody>
           {letters.map((l) => (
             <tr key={l.id}>
+              <td>{!l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
               <td>{l.title}</td>
               <td>{recipients.find((r) => r.id === l.recipientId)?.name ?? l.recipientId}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
@@ -134,7 +152,7 @@ function Letters() {
               </td>
             </tr>
           ))}
-          {letters.length === 0 && <tr><td colSpan={4}>Nothing here yet. Compose your first letter above.</td></tr>}
+          {letters.length === 0 && <tr><td colSpan={5}>Nothing here yet. Compose your first letter above.</td></tr>}
         </tbody>
       </table>
     </main>

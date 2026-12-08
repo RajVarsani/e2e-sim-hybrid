@@ -27,9 +27,11 @@ test.describe("Letters", () => {
     // 4. View the CRM clients on the portal.
     await expect(page.getByRole("status")).toHaveText("Your CRM is connected");
     const clients = page.getByRole("list", { name: "CRM clients" });
-    await expect(clients.getByRole("listitem")).toHaveCount(3);
+    await expect(clients.getByRole("listitem")).toHaveCount(4);
     await expect(clients).toContainText("Jordan Lee");
     await expect(clients).toContainText("Sam Patel");
     await expect(clients).toContainText("Riley Chen");
+    await expect(clients).toContainText("Morgan Diaz (morgan.diaz@clients.example.test)");
+    await expect(page.getByRole("heading", { name: "Clients (4)", exact: true })).toBeVisible();
   });
 });

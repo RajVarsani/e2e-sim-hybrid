@@ -27,6 +27,7 @@ function reseed() {
   ins.run("Jordan Lee", "jordan.lee@clients.example.test");
   ins.run("Sam Patel", "sam.patel@clients.example.test");
   ins.run("Riley Chen", "riley.chen@clients.example.test");
+  ins.run("Morgan Diaz", "morgan.diaz@clients.example.test");
 }
 if ((db.query("SELECT COUNT(*) AS n FROM users").get() as { n: number }).n === 0) reseed();
 

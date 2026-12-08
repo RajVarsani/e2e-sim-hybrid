@@ -127,14 +127,12 @@ function Letters() {
       <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>
       {bulkNotice && <p className="ok" role="status">{bulkNotice}</p>}
       <table>
-        <thead><tr><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
+        <thead><tr><th></th><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
         <tbody>
           {letters.map((l) => (
             <tr key={l.id}>
-              <td>
-                {!l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}{" "}
-                {l.title}
-              </td>
+              <td>{!l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
+              <td>{l.title}</td>
               <td>{recipients.find((r) => r.id === l.recipientId)?.name ?? l.recipientId}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
               <td>
@@ -154,7 +152,7 @@ function Letters() {
               </td>
             </tr>
           ))}
-          {letters.length === 0 && <tr><td colSpan={4}>No letters yet.</td></tr>}
+          {letters.length === 0 && <tr><td colSpan={5}>No letters yet.</td></tr>}
         </tbody>
       </table>
     </main>

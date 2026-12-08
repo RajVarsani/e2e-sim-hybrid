@@ -25,7 +25,7 @@ test.describe("Whitespace-only fields", () => {
     await form.getByLabel("Body").fill("  Real body  ");
     await form.getByRole("button", { name: "Create letter" }).click();
     await expect(form.getByRole("alert")).toHaveCount(0);
-    await expect(page.getByRole("row").filter({ hasText: "Padded title" }).getByRole("cell", { name: "Select Padded title Padded title", exact: true })).toBeVisible();
+    await expect(page.getByRole("row").filter({ hasText: "Padded title" }).getByRole("cell", { name: "Padded title", exact: true })).toBeVisible();
   });
 
   test("T16 Edit with blank title is rejected, API trims and validates PUT", async ({ page }) => {

@@ -26,21 +26,21 @@ test.describe("Portal client-side navigation", () => {
 
     await page.getByRole("link", { name: "Back to inbox" }).click();
     await expect(page).toHaveURL(`${urls.portal}/`);
-    await expect(page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "My letters" })).toBeVisible();
     expect(await survived()).toBe(true);
 
     await page.getByRole("link", { name: "Nav letter" }).click();
     await expect(page.getByLabel("Letter content")).toBeVisible();
     await page.getByRole("link", { name: "Portal" }).click();
     await expect(page).toHaveURL(`${urls.portal}/`);
-    await expect(page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "My letters" })).toBeVisible();
 
     await page.goBack();
     await expect(page).toHaveURL(`${urls.portal}/letters/1`);
     await expect(page.getByLabel("Letter content")).toHaveText("Nav body text.");
     await page.goForward();
     await expect(page).toHaveURL(`${urls.portal}/`);
-    await expect(page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "My letters" })).toBeVisible();
     expect(await survived()).toBe(true);
 
     // a modified click keeps the browser default (opens a new tab) and leaves this page alone
@@ -64,7 +64,7 @@ test.describe("Portal client-side navigation", () => {
     await page.evaluate(() => { (window as Marked).__noReload = true; });
     await page.getByRole("link", { name: "Back to inbox" }).click();
     await expect(page).toHaveURL(`${urls.portal}/`);
-    await expect(page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "My letters" })).toBeVisible();
     expect(await page.evaluate(() => (window as Marked).__noReload === true)).toBe(true);
   });
 
@@ -86,7 +86,7 @@ test.describe("Portal client-side navigation", () => {
     await page.evaluate(() => { (window as Marked).__noReload = true; });
     await page.getByRole("link", { name: "Back to inbox" }).click();
     await expect(page).toHaveURL(`${urls.portal}/`);
-    await expect(page.getByRole("heading", { name: "Inbox" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "My letters" })).toBeVisible();
     expect(await page.evaluate(() => (window as Marked).__noReload === true)).toBe(true);
   });
 });

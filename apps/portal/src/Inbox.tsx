@@ -9,7 +9,7 @@ export default function Inbox() {
   const { data } = usePoll(fetchInbox, 1000);
   return (
     <main>
-      <h2>Inbox</h2>
+      <h2>My letters</h2>
       <table>
         <thead><tr><th>Letter</th><th>Status</th></tr></thead>
         <tbody>
@@ -19,7 +19,7 @@ export default function Inbox() {
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
             </tr>
           ))}
-          {data?.length === 0 && <tr><td colSpan={2}>No letters yet.</td></tr>}
+          {data?.length === 0 && <tr><td colSpan={2}>You have no letters yet.</td></tr>}
         </tbody>
       </table>
     </main>

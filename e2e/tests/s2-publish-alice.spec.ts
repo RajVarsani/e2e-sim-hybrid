@@ -22,8 +22,8 @@ test.describe("Letters", () => {
     await expect(row).toBeVisible();
     await expect(row).toContainText(/draft/i);
 
-    // 3. Click Publish (the publish action).
-    await row.getByRole("button", { name: "Publish" }).click();
+    // 3. Click Send (the publish action).
+    await row.getByRole("button", { name: "Send" }).click();
     await expect(row).toContainText(/rendering/i);
 
     // 4. Wait up to ~10s for the render.

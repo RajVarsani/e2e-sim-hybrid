@@ -1,49 +1,49 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T20:03:21.810Z",
- "commit": "879a33a793400bf877b80bec535092aa600dd685",
- "suiteMs": 62079,
+ "generatedAt": "2026-12-08T20:05:32.080Z",
+ "commit": "8ec73a32e5fc4d80e35a2ba06688452dd23f50ff",
+ "suiteMs": 65538,
  "tests": {
   "e2e/seed.spec.ts::seed": {
    "file": "e2e/seed.spec.ts",
    "title": "seed",
-   "durationMs": 298,
+   "durationMs": 288,
    "scenarios": []
   },
   "e2e/tests/bulk-publish.spec.ts::Bulk publish > publish selected letters at once": {
    "file": "e2e/tests/bulk-publish.spec.ts",
    "title": "publish selected letters at once",
-   "durationMs": 5521,
+   "durationMs": 5712,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Denying CRM access shows cancelled message and a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Denying CRM access shows cancelled message and a way back",
-   "durationMs": 755,
+   "durationMs": 745,
    "scenarios": []
   },
   "e2e/tests/crm-denied.spec.ts::CRM consent outcomes > T11 Other CRM failures keep the failed message and also offer a way back": {
    "file": "e2e/tests/crm-denied.spec.ts",
    "title": "T11 Other CRM failures keep the failed message and also offer a way back",
-   "durationMs": 493,
+   "durationMs": 464,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Inbox items expose read flag via API": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Inbox items expose read flag via API",
-   "durationMs": 371,
+   "durationMs": 339,
    "scenarios": []
   },
   "e2e/tests/notifications.spec.ts::Portal notifications > T05 Unread ready letters are counted and badged until opened": {
    "file": "e2e/tests/notifications.spec.ts",
    "title": "T05 Unread ready letters are counted and badged until opened",
-   "durationMs": 1749,
+   "durationMs": 1734,
    "scenarios": []
   },
   "e2e/tests/s1-admin-login.spec.ts::Letters > S1 Admin login: wrong password then correct login": {
    "file": "e2e/tests/s1-admin-login.spec.ts",
    "title": "S1 Admin login: wrong password then correct login",
-   "durationMs": 435,
+   "durationMs": 408,
    "scenarios": [
     "S1"
    ]
@@ -51,7 +51,7 @@
   "e2e/tests/s2-publish-alice.spec.ts::Letters > S2 Create and publish letter, Alice sees it in portal": {
    "file": "e2e/tests/s2-publish-alice.spec.ts",
    "title": "S2 Create and publish letter, Alice sees it in portal",
-   "durationMs": 5782,
+   "durationMs": 5265,
    "scenarios": [
     "S2"
    ]
@@ -59,7 +59,7 @@
   "e2e/tests/s3-connect-crm.spec.ts::Letters > S3 Portal Alice connects CRM via OAuth and sees clients": {
    "file": "e2e/tests/s3-connect-crm.spec.ts",
    "title": "S3 Portal Alice connects CRM via OAuth and sees clients",
-   "durationMs": 821,
+   "durationMs": 820,
    "scenarios": [
     "S3"
    ]
@@ -67,7 +67,7 @@
   "e2e/tests/s4-edit-published.spec.ts::Letters > S4 Edit published letter re-renders and Alice sees new body": {
    "file": "e2e/tests/s4-edit-published.spec.ts",
    "title": "S4 Edit published letter re-renders and Alice sees new body",
-   "durationMs": 11200,
+   "durationMs": 9180,
    "scenarios": [
     "S4"
    ]
@@ -75,7 +75,7 @@
   "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed": {
    "file": "e2e/tests/s5-force-fail.spec.ts",
    "title": "S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
-   "durationMs": 6762,
+   "durationMs": 6746,
    "scenarios": [
     "S5"
    ]
@@ -83,7 +83,7 @@
   "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter": {
    "file": "e2e/tests/s6-bob-isolation.spec.ts",
    "title": "S6 Bob cannot access Alice's letter",
-   "durationMs": 7745,
+   "durationMs": 4783,
    "scenarios": [
     "S6"
    ]
@@ -91,91 +91,97 @@
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 a letter still being prepared shows the preparing message": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 a letter still being prepared shows the preparing message",
-   "durationMs": 514,
+   "durationMs": 529,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 callback with an invalid code shows failed and links back without reload": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 callback with an invalid code shows failed and links back without reload",
-   "durationMs": 507,
+   "durationMs": 506,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 deep links still work and unknown letters link back to the inbox",
-   "durationMs": 621,
+   "durationMs": 639,
    "scenarios": []
   },
   "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load": {
    "file": "e2e/tests/s7-portal-client-nav.spec.ts",
    "title": "T08 links and back button navigate without a full page load",
-   "durationMs": 707,
+   "durationMs": 753,
    "scenarios": []
   },
   "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere": {
    "file": "e2e/tests/t03-delete-letter.spec.ts",
    "title": "T03 Keep restores actions, Confirm removes the letter everywhere",
-   "durationMs": 8428,
+   "durationMs": 8413,
    "scenarios": []
   },
   "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form": {
    "file": "e2e/tests/t04-admin-copy.spec.ts",
    "title": "T04 Letter Studio naming, empty state and compose form",
-   "durationMs": 456,
+   "durationMs": 474,
+   "scenarios": []
+  },
+  "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared": {
+   "file": "e2e/tests/t07-failed-letter.spec.ts",
+   "title": "T07 a failed letter says it could not be delivered, not that it is being prepared",
+   "durationMs": 6790,
    "scenarios": []
   },
   "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller": {
    "file": "e2e/tests/t09-crm-search.spec.ts",
    "title": "T09 Portal searches CRM clients and API filters per caller",
-   "durationMs": 941,
+   "durationMs": 947,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 a letter still rendering is not shown as delivered",
-   "durationMs": 4757,
+   "durationMs": 6778,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 inbox API reports delivered",
-   "durationMs": 25,
+   "durationMs": 23,
    "scenarios": []
   },
   "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered": {
    "file": "e2e/tests/t14-delivered.spec.ts",
    "title": "T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
-   "durationMs": 744,
+   "durationMs": 761,
    "scenarios": []
   },
   "e2e/tests/t19-portal-copy.spec.ts::Portal copy > T19 Friendly portal copy and tab title": {
    "file": "e2e/tests/t19-portal-copy.spec.ts",
    "title": "T19 Friendly portal copy and tab title",
-   "durationMs": 340,
+   "durationMs": 352,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Save a template, reload, start a letter from it",
-   "durationMs": 573,
+   "durationMs": 567,
    "scenarios": []
   },
   "e2e/tests/templates.spec.ts::Letter templates > T01 Templates API is admin only and delete works; reset clears": {
    "file": "e2e/tests/templates.spec.ts",
    "title": "T01 Templates API is admin only and delete works; reset clears",
-   "durationMs": 363,
+   "durationMs": 358,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Admin shows API error for blank title, keeps values, clears on success",
-   "durationMs": 603,
+   "durationMs": 605,
    "scenarios": []
   },
   "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT": {
    "file": "e2e/tests/whitespace-validation.spec.ts",
    "title": "T16 Edit with blank title is rejected, API trims and validates PUT",
-   "durationMs": 568,
+   "durationMs": 559,
    "scenarios": []
   }
  },
@@ -275,6 +281,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -295,6 +302,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -315,6 +323,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -335,6 +344,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -355,6 +365,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -375,6 +386,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -395,6 +407,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -415,6 +428,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -435,6 +449,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -455,6 +470,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -475,6 +491,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -495,6 +512,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -1130,6 +1148,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 callback with an invalid code shows failed and links back without reload",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it"
@@ -1153,6 +1172,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
@@ -1173,6 +1193,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered",
@@ -1188,6 +1209,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 deep links still work and unknown letters link back to the inbox",
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered"
   ],
@@ -1230,6 +1252,7 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 seed accepts delivered and the legacy ready alias, both stored as delivered",
    "e2e/tests/templates.spec.ts::Letter templates > T01 Save a template, reload, start a letter from it",
@@ -1255,6 +1278,7 @@
    "e2e/tests/s7-portal-client-nav.spec.ts::Portal client-side navigation > T08 links and back button navigate without a full page load",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t09-crm-search.spec.ts::CRM client search > T09 Portal searches CRM clients and API filters per caller",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 inbox API reports delivered",
@@ -1281,6 +1305,7 @@
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
    "e2e/tests/t04-admin-copy.spec.ts::Admin copy > T04 Letter Studio naming, empty state and compose form",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Admin shows API error for blank title, keeps values, clears on success",
    "e2e/tests/whitespace-validation.spec.ts::Whitespace-only fields > T16 Edit with blank title is rejected, API trims and validates PUT"
@@ -1292,6 +1317,7 @@
    "e2e/tests/s5-force-fail.spec.ts::Letters > S5 forceFail publish ends failed with Retry; Alice inbox shows failed",
    "e2e/tests/s6-bob-isolation.spec.ts::Letters > S6 Bob cannot access Alice's letter",
    "e2e/tests/t03-delete-letter.spec.ts::Delete letter > T03 Keep restores actions, Confirm removes the letter everywhere",
+   "e2e/tests/t07-failed-letter.spec.ts::Failed letter page > T07 a failed letter says it could not be delivered, not that it is being prepared",
    "e2e/tests/t14-delivered.spec.ts::Status delivered > T14 a letter still rendering is not shown as delivered"
   ],
   "api POST /templates": [

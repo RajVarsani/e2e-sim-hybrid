@@ -89,6 +89,19 @@ app.post("/letters", auth, adminOnly, async (c) => {
   return c.json(adminView(fresh(Number(r.lastInsertRowid))!), 201);
 });
 
+// admin: letter templates
+app.get("/templates", auth, adminOnly, (c) => c.json(db.query("SELECT id, name, title, body FROM templates ORDER BY id").all()));
+app.post("/templates", auth, adminOnly, async (c) => {
+  const { name, title, body } = await c.req.json().catch(() => ({}));
+  if (!name || !title || !body) return c.json({ error: "name, title and body are required" }, 400);
+  const r = db.query("INSERT INTO templates (name, title, body) VALUES (?, ?, ?)").run(name, title, body);
+  return c.json({ id: Number(r.lastInsertRowid), name, title, body }, 201);
+});
+app.delete("/templates/:id", auth, adminOnly, (c) => {
+  db.query("DELETE FROM templates WHERE id = ?").run(Number(c.req.param("id")));
+  return c.json({ ok: true });
+});
+
 function startRender(id: number, forceFail: boolean) {
   const delay = 2000 + Math.random() * 4000;
   db.query("UPDATE letters SET status = 'rendering', render_at = ?, force_fail = ?, updated_at = ? WHERE id = ?")

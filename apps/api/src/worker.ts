@@ -7,7 +7,7 @@ setInterval(() => {
   for (const l of due) {
     const fail = l.force_fail === 1 || (process.env.FLAKY === "1" && Math.random() < 0.1);
     if (fail) db.query("UPDATE letters SET status = 'failed', updated_at = ? WHERE id = ?").run(Date.now(), l.id);
-    else db.query("UPDATE letters SET status = 'ready', rendered_body = ?, rendered_version = ?, updated_at = ? WHERE id = ?")
+    else db.query("UPDATE letters SET status = 'delivered', rendered_body = ?, rendered_version = ?, updated_at = ? WHERE id = ?")
       .run(l.body, l.version, Date.now(), l.id);
   }
 }, 250);

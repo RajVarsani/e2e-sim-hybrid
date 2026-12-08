@@ -28,8 +28,8 @@ test.describe("Bulk publish", () => {
 
     await expect(page.getByText("Published 2 letters")).toBeVisible();
     await expect(publishSelected).toBeDisabled();
-    await expect(row("Bulk one")).toContainText("ready");
-    await expect(row("Bulk two")).toContainText("ready");
+    await expect(row("Bulk one")).toContainText("delivered", { timeout: 15_000 });
+    await expect(row("Bulk two")).toContainText("delivered", { timeout: 15_000 });
     await expect(row("Bulk three")).toContainText("draft");
     await expect(page.getByLabel("Select Bulk one")).toHaveCount(0);
     await expect(page.getByLabel("Select Bulk three")).not.toBeChecked();

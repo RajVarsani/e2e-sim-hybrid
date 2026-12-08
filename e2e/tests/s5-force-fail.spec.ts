@@ -19,12 +19,12 @@ test.describe("Letters", () => {
     await expect(row.getByRole("cell", { name: "draft" })).toBeVisible();
 
     // 2. Click Publish (the publish action).
-    await row.getByRole("button", { name: "Publish" }).click();
+    await row.getByRole("button", { name: "Send" }).click();
     await expect(row.getByRole("cell", { name: "rendering" })).toBeVisible();
 
     // 3. Wait up to ~10s.
     await expect(row.getByRole("cell", { name: "failed" })).toBeVisible({ timeout: 15_000 });
-    await expect(row.getByRole("button", { name: "Retry" })).toBeVisible();
+    await expect(row.getByRole("button", { name: "Resend" })).toBeVisible();
 
     // 4. In a second session sign in to portal as alice@example.test / alice-pass-1.
     const alice = await newSession(browser);

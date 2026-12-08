@@ -32,7 +32,7 @@ export async function newSession(browser: Browser) {
 export async function adminLogin(page: Page, query = "") {
   await page.goto(urls.admin + query);
   await signIn(page, "admin@example.test", "admin-pass-1");
-  await expect(page.getByRole("heading", { name: "Letters Admin" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Letter Studio" })).toBeVisible();
 }
 
 export async function portalLogin(page: Page, who: "alice" | "bob") {
@@ -42,9 +42,9 @@ export async function portalLogin(page: Page, who: "alice" | "bob") {
 }
 
 export async function createLetter(page: Page, title: string, body: string, recipient = "Alice") {
-  const form = page.getByRole("form", { name: "New letter" });
+  const form = page.getByRole("form", { name: "Compose letter" });
   await form.getByLabel("Title").fill(title);
   await form.getByLabel("Body").fill(body);
   await form.getByLabel("Recipient").selectOption({ label: `${recipient} Portal (${recipient.toLowerCase()}@example.test)` });
-  await form.getByRole("button", { name: "Create letter" }).click();
+  await form.getByRole("button", { name: "Save draft" }).click();
 }

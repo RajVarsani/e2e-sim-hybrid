@@ -23,13 +23,13 @@ test.describe("Letters", () => {
     await signIn(page, "admin@example.test", "wrong-pass");
     await expect(page.getByRole("alert")).toHaveText("Invalid email or password");
     await expect(page.getByRole("heading", { name: "Sign in" })).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Letters Admin" })).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Letter Studio" })).toHaveCount(0);
 
     // 3. Clear password, enter admin-pass-1, click Sign in.
     await page.getByLabel("Password").clear();
     await page.getByLabel("Password").fill("admin-pass-1");
     await page.getByRole("button", { name: "Sign in" }).click();
-    await expect(page.getByRole("heading", { name: "Letters Admin" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Letter Studio" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Sign in" })).toHaveCount(0);
   });
 });

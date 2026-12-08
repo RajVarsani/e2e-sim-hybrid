@@ -24,6 +24,8 @@ if (!(db.query("PRAGMA table_info(letters)").all() as { name: string }[]).some((
   db.exec("ALTER TABLE letters ADD COLUMN read INTEGER DEFAULT 0");
 }
 
+db.exec("UPDATE letters SET status = 'delivered' WHERE status = 'ready'");
+
 export function wipeAndSeed() {
   db.exec("DELETE FROM users; DELETE FROM sessions; DELETE FROM letters; DELETE FROM crm_connections; DELETE FROM crm_clients; DELETE FROM templates;");
   const ins = db.prepare("INSERT INTO users (email, name, password, role) VALUES (?, ?, ?, ?)");

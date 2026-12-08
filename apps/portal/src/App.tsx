@@ -37,7 +37,7 @@ function usePoll<T>(fn: () => Promise<T>, ms: number) {
 function Notifications() {
   const fetchInbox = useCallback(() => api<Item[]>("/inbox"), []);
   const { data } = usePoll(fetchInbox, 1000);
-  const n = data?.filter((l) => l.status === "ready" && !l.read).length ?? 0;
+  const n = data?.filter((l) => l.status === "delivered" && !l.read).length ?? 0;
   return <span>Notifications ({n})</span>;
 }
 
@@ -52,7 +52,7 @@ function Inbox() {
         <tbody>
           {data?.map((l) => (
             <tr key={l.id}>
-              <td>{l.status === "ready" ? <a href={`/letters/${l.id}`}>{l.title}</a> : l.title}{l.status === "ready" && !l.read && <> <span className="status">New</span></>}</td>
+              <td>{l.status === "delivered" ? <a href={`/letters/${l.id}`}>{l.title}</a> : l.title}{l.status === "delivered" && !l.read && <> <span className="status">New</span></>}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
             </tr>
           ))}
@@ -73,7 +73,7 @@ function LetterView({ id }: { id: number }) {
       <a href="/">Back to inbox</a>
       <h2>{data.title}</h2>
       <p>Status: <span className={`status status-${data.status}`}>{data.status}</span></p>
-      {data.status === "ready" ? <article aria-label="Letter content">{data.content}</article> : <p>This letter is being prepared...</p>}
+      {data.status === "delivered" ? <article aria-label="Letter content">{data.content}</article> : <p>This letter is being prepared...</p>}
     </main>
   );
 }

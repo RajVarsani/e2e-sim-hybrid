@@ -10,19 +10,19 @@ type Recipient = { id: number; name: string; email: string };
 export default function App() {
   const { user, setUser, loading, logout } = useSession();
   if (loading) return <main><p>Loading...</p></main>;
-  if (!user) return <Login role="admin" onLogin={setUser} />;
+  if (!user) return <Login roles={["admin", "editor"]} onLogin={setUser} />;
   return (
     <>
       <header>
         <h1>Letter Studio</h1>
-        <span>{user.name} <button className="secondary" onClick={logout}>Sign out</button></span>
+        <span>{user.name} ({user.role}) <button className="secondary" onClick={logout}>Sign out</button></span>
       </header>
-      <Letters />
+      <Letters canPublish={user.role === "admin"} />
     </>
   );
 }
 
-function Letters() {
+function Letters({ canPublish }: { canPublish: boolean }) {
   const [letters, setLetters] = useState<Letter[]>([]);
   const [recipients, setRecipients] = useState<Recipient[]>([]);
   const [editing, setEditing] = useState<Letter | null>(null);
@@ -124,14 +124,14 @@ function Letters() {
       </form>
 
       <h2>Letters</h2>
-      <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>
+      {canPublish && <button disabled={selected.length === 0} onClick={publishSelected}>Publish selected</button>}
       {bulkNotice && <p className="ok" role="status">{bulkNotice}</p>}
       <table>
         <thead><tr><th></th><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
         <tbody>
           {letters.map((l) => (
             <tr key={l.id}>
-              <td>{!l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
+              <td>{canPublish && !l.published && <input type="checkbox" aria-label={`Select ${l.title}`} checked={selected.includes(l.id)} onChange={() => toggle(l.id)} />}</td>
               <td>{l.title}</td>
               <td>{recipients.find((r) => r.id === l.recipientId)?.name ?? l.recipientId}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
@@ -145,7 +145,7 @@ function Letters() {
                 ) : (
                   <>
                     <button className="secondary" onClick={() => setEditing(l)}>Edit</button>{" "}
-                    {(!l.published || l.status === "failed") && <button onClick={() => publish(l)}>{l.status === "failed" ? "Resend" : "Send"}</button>}{" "}
+                    {canPublish && (!l.published || l.status === "failed") && <button onClick={() => publish(l)}>{l.status === "failed" ? "Resend" : "Send"}</button>}{" "}
                     <button className="secondary" onClick={() => setConfirmingId(l.id)}>Delete</button>
                   </>
                 )}
